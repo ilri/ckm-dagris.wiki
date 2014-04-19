@@ -5,13 +5,13 @@ We will be using this wiki for documenting everything we do during the developme
 
 * [Introduction](https://github.com/ilri/DAGRIS/wiki/Introduction)
 * [Development Environment Setup](https://github.com/ilri/DAGRIS/wiki/Development-Environment-Setup)
-  * Operating System (Desktop)
-  * Version Control
-  * Client/Server communication
-  * Virtualization Software
-  * Virtual Development Environment Manager
-    * Operating System (Virtual Server)
-  * Content Management System: Drupal
-  * Drupal ## Scripting Tool: Drush
+  * Operating System(Desktop): Ubuntu 14.04 LTS
+  * Version Control: Git
+  * Client/Server communication: OpenSSH
+  * Virtualization Software: VirtualBox
+  * Virtual Development Environment Manager: Vagrant
+    * Operating System(Virtual Server): Vagrant Box
+  * Content Management System: Drupal 
+  * Scripting Tool: Drush
   * IDE: Netbeans
   * Productivity Suite: LibreOffice
