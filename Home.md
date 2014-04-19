@@ -9,7 +9,7 @@ We will be using this wiki for documenting everything we do during the developme
   * [Version Control: Git](https://github.com/ilri/DAGRIS/wiki/Version-Control:-Git)
   * [Client/Server communication: OpenSSH](https://github.com/ilri/DAGRIS/wiki/Client-Server-Communication:-OpenSSH)
   * [Virtualization Software: VirtualBox](https://github.com/ilri/DAGRIS/wiki/Virtualization-Software:-VirtualBox)
-  * Virtual Development Environment Manager: Vagrant
+  * [Virtual Development Environment Manager: Vagrant](https://github.com/ilri/DAGRIS/wiki/Virtual-Development-Environment-Manager:-Vagrant)
     * Operating System(Virtual Server): Ubuntu 14.04 LTS (Server)
   * Content Management System: Drupal 
   * Scripting Tool: Drush
