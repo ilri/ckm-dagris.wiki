@@ -5,9 +5,9 @@ We will be using this wiki for documenting everything we do during the developme
 
 * [Introduction](https://github.com/ilri/DAGRIS/wiki/Introduction)
 * [Development Environment Setup](https://github.com/ilri/DAGRIS/wiki/Development-Environment-Setup)
-  * Operating System(Desktop): Ubuntu 14.04 LTS
-  * Version Control: Git
-  * Client/Server communication: OpenSSH
+  * [Operating System(Desktop): Ubuntu 14.04 LTS](https://github.com/ilri/DAGRIS/wiki/Operating-System(Desktop):-Ubuntu-14.04-LTS)
+  * [Version Control: Git](https://github.com/ilri/DAGRIS/wiki/Version-Control:-Git)
+  * [Client/Server communication: OpenSSH](https://github.com/ilri/DAGRIS/wiki/Client-Server-Communication:-OpenSSH)
   * Virtualization Software: VirtualBox
   * Virtual Development Environment Manager: Vagrant
     * Operating System(Virtual Server): Ubuntu 14.04 LTS (Server)
