@@ -5,7 +5,7 @@ To install VirtualBox on your [Ubuntu OS](https://github.com/ilri/DAGRIS/wiki/Op
 1. A library that VirtualBox depends on is missing in 14.04 so we need to fix that first. To install the library, open the terminal, `Ctrl+Alt+t` and then type in `sudo apt-get install libsdl1.2debian`. 
 2. Download the latest version of VirtualBox for Ubuntu, [x86](http://download.virtualbox.org/virtualbox/4.3.10/virtualbox-4.3_4.3.10-93012~Ubuntu~raring_i386.deb) version or [AMD64](http://download.virtualbox.org/virtualbox/4.3.10/virtualbox-4.3_4.3.10-93012~Ubuntu~raring_amd64.deb). _Be sure to choose the one that suites your Operating System type._
 
-**Note**: The latest version of VirtualBox for Ubuntu is for the 13.10 release, but that would work just fine on 14.04.
+    **Note**: The latest version of VirtualBox for Ubuntu is for the 13.10 release, but that would work just fine on 14.04.
 
 3. Once the download finishes, Open the terminal `Ctrl+Alt+t`.
 4. Then run the `.deb` installer (normally downloaded to your *Downloads* folder), `sudo dpkg -i Downloads/virtualbox-4.3_4.3.10-93012~Ubuntu~raring_amd64.deb` assuming you've downloaded the AMD64 version.
