@@ -10,7 +10,7 @@ We will be using this wiki for documenting everything we do during the developme
   * Client/Server communication: OpenSSH
   * Virtualization Software: VirtualBox
   * Virtual Development Environment Manager: Vagrant
-    * Operating System(Virtual Server): Vagrant Box
+    * Operating System(Virtual Server): Ubuntu 14.04 LTS (Server)
   * Content Management System: Drupal 
   * Scripting Tool: Drush
   * IDE: Netbeans
