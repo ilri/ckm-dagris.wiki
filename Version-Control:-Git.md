@@ -2,7 +2,7 @@
 
 Assuming you have successfully installed your [Ubuntu operating system](https://github.com/ilri/DAGRIS/wiki/Operating-System(Desktop):-Ubuntu-14.04-LTS), to install git:
 
-1. Open a terminal window by pressing `Ctrl + Alt + t`.
+1. Open a terminal window by pressing `Ctrl+Alt+t`.
 2. Update Ubuntu software sources `sudo apt-get update`
 3. Install Git `sudo apt-get install git`
 4. Check if Git is installed properly `git --version`
