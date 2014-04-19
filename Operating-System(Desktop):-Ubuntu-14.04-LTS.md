@@ -1,4 +1,4 @@
-> **Ubuntu** (/ʊˈbʊntuː/ uu-buun-too) is a [Debian](http://en.wikipedia.org/wiki/Debian)-based [Linux](http://en.wikipedia.org/wiki/Linux) operating system, with Unity as its default desktop environment (GNOME was the previous desktop environment). It is based on free software and named after the Southern African philosophy of ubuntu (literally, "human-ness"), which often is translated as "humanity towards others" or "the belief in a universal bond of sharing that connects all humanity".
+> **Ubuntu** (/ʊˈbʊntuː/ uu-buun-too) is a [Debian](http://en.wikipedia.org/wiki/Debian)-based [Linux](http://en.wikipedia.org/wiki/Linux) operating system, with Unity as its default desktop environment (GNOME was the previous desktop environment). It is based on free software and named after the Southern African philosophy of ubuntu (literally, "human-ness"), which often is translated as _"humanity towards others"_ or _"the belief in a universal bond of sharing that connects all humanity"_.
 
 > According to some metrics, Ubuntu is the most popular desktop Linux distribution.
 
