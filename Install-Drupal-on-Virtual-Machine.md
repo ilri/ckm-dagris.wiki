@@ -15,5 +15,5 @@ The next logical set is to setup the Drupal site on our Virtual Machine, to do t
 
 Drush will do its magic and the DAGRIS project will be installed and configured with the Superadmin credentials; **Username:** admin and **Password:** pass.
 
-To make sure everything is working properly, open a browser window and point to http://dagris.local, this should show the Drupal home page.
+**To make sure everything is working properly, open a browser window and point to http://dagris.local, this should show the Drupal home page.**
 
