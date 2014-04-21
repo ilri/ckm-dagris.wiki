@@ -13,8 +13,8 @@ We will be using this wiki for documenting everything we do during the developme
   * [Virtual Development Environment Manager: Vagrant](https://github.com/ilri/DAGRIS/wiki/Virtual-Development-Environment-Manager:-Vagrant)
     * [Add our Vagrant base box (Virtual Server): Ubuntu 14.04 LTS (Server)](https://github.com/ilri/DAGRIS/wiki/Virtual-Development-Environment-Manager:-Vagrant#add-our-vagrant-base-box)
   * [Cloning the DAGRIS project ](https://github.com/ilri/DAGRIS/wiki/Cloning-the-DAGRIS-project)
-  * Configuring our Virtual Server
-    * Install gd: Graphics Library for PHP
-    * Install Drush: Our Drupal Scripting Tool
+  * [Configuring our Virtual Server](https://github.com/ilri/DAGRIS/wiki/Configuring-our-Virtual-Server)
+    * [Install gd: Graphics Library for PHP](https://github.com/ilri/DAGRIS/wiki/Configuring-our-Virtual-Server#install-php5-gd-library)
+    * [Install Drush: Our Drupal Scripting Tool](https://github.com/ilri/DAGRIS/wiki/Configuring-our-Virtual-Server#install-drush)
   * IDE: Netbeans
   * Productivity Suite: LibreOffice
