@@ -17,7 +17,7 @@ Second we will configure the web server on our Virtual Machine to handle custom 
 
 1. First install [Composer](https://getcomposer.org/), a dependency manager for PHP, while still logged into the virtual server: 
    * run the command, `curl -sS https://getcomposer.org/installer | php`
-   * then, `mv composer.phar /usr/local/bin/composer`
+   * then, `sudo mv composer.phar /usr/local/bin/composer`
    * to make sure that Composer has been properly installed, run the command, `composer -v`
 2. To install the stabel 6.* Drush using Composer:
    * run the command, `composer global require drush/drush:6.*`
