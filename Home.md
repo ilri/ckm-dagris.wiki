@@ -8,10 +8,13 @@ We will be using this wiki for documenting everything we do during the developme
   * [Operating System(Desktop): Ubuntu 14.04 LTS](https://github.com/ilri/DAGRIS/wiki/Operating-System(Desktop):-Ubuntu-14.04-LTS)
   * [Version Control: Git](https://github.com/ilri/DAGRIS/wiki/Version-Control:-Git)
   * [Client/Server communication: OpenSSH](https://github.com/ilri/DAGRIS/wiki/Client-Server-Communication:-OpenSSH)
+  * [Git/Github Configuration](https://github.com/ilri/DAGRIS/wiki/Git-Github-Configuration)
   * [Virtualization Software: VirtualBox](https://github.com/ilri/DAGRIS/wiki/Virtualization-Software:-VirtualBox)
   * [Virtual Development Environment Manager: Vagrant](https://github.com/ilri/DAGRIS/wiki/Virtual-Development-Environment-Manager:-Vagrant)
-    * Operating System(Virtual Server): Ubuntu 14.04 LTS (Server)
-  * Content Management System: Drupal 
-  * Scripting Tool: Drush
+    * [Add our Vagrant base box (Virtual Server): Ubuntu 14.04 LTS (Server)](https://github.com/ilri/DAGRIS/wiki/Virtual-Development-Environment-Manager:-Vagrant#add-our-vagrant-base-box)
+  * [Cloning the DAGRIS project ](https://github.com/ilri/DAGRIS/wiki/Cloning-the-DAGRIS-project)
+  * Configuring our Virtual Server
+    * Install gd: Graphics Library for PHP
+    * Install Drush: Our Drupal Scripting Tool
   * IDE: Netbeans
   * Productivity Suite: LibreOffice
