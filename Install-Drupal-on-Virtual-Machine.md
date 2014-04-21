@@ -1,6 +1,6 @@
 The whole point we have done all this ground work is to install and use Drupal. When you [cloned the DAGRIS project from GitHub](https://github.com/ilri/DAGRIS/wiki/Cloning-the-DAGRIS-project) a working Drupal file system has already been downloaded to you system and is now accessible using you local machine's browser when you point to http://dagris.local.
 
-The next logical set is to setup the Drupal site on our Virtual Machine, to do this we need nothing more than one command issued through **Drush** as follows:
+The next logical step is to setup the Drupal site on our Virtual Machine, to do this we need nothing more than one command issued through **Drush** as follows:
 
 1. Open the terminal, `Ctrl+Alt+T`.
 2. Move to you project root directory, `mv Projects/drupal/DAGRIS`.
