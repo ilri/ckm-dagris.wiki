@@ -18,5 +18,6 @@ We will be using this wiki for documenting everything we do during the developme
     * [Install Drush: Our Drupal Scripting Tool](https://github.com/ilri/DAGRIS/wiki/Configuring-our-Virtual-Server#install-drush)
     * [Configure Web Server(Apache)](https://github.com/ilri/DAGRIS/wiki/_preview#configure-web-serverapache)
     * [Editing `/etc/hosts` on Host Machine](https://github.com/ilri/DAGRIS/wiki/_preview#edit-etchosts-on-host-machine)
+  * [Installing Drupal on Virtual Machine](https://github.com/ilri/DAGRIS/wiki/Install-Drupal-on-Virtual-Machine)
   * IDE: Netbeans
   * Productivity Suite: LibreOffice
