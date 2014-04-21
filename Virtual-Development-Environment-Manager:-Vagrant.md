@@ -8,15 +8,16 @@ We will be using Vagrant mainly for creating our Virtual Development Server, whi
 3. Then run `sudo dpkg -i Downloads/vagrant_1.5.3_x86_64.deb` in the terminal.
 4. To check if vagrant is installed properly, in the terminal run `vagrant --version`.
 
-## Creating our Development Box
+### Add our Vagrant base box
 
 The Development Box is the virtual server that will be used to host our Drupal application. Although we will be modifying the source code of our application on our local machine, we will be running it on the virtual server. Vagrant handles this for us seamlessly. Configuring our development environment in such a way allows us to run/deploy our application with little to no modification on other machines.
 
 Creating a development box is a time taking task but once we have a [base box](http://docs.vagrantup.com/v2/getting-started/boxes.html) added on our local machine creating new development sandboxes would be a breeze.
 
-To create a development box:
-1. First install a base box, we will be using an Ubuntu 14.04 LTS Server configured by a [member of the Vagrant Community](https://vagrantcloud.com/OlliM/ubuntu-trusty-tahr). Open the terminal, `Ctrl+Alt+T` and run:
+1. To install a base box, we will be using an Ubuntu 14.04 LTS Server configured by a [member of the Vagrant Community](https://vagrantcloud.com/OlliM/ubuntu-trusty-tahr). Open the terminal, `Ctrl+Alt+T` and run:
 
-`vagrant box add OlliM/ubuntu-trusty-tahr`
+  `vagrant box add OlliM/ubuntu-trusty-tahr`
 
-# TBC 
+2. Once this lengthy process finishes, you'll see that you have an Ubuntu 14.04 Server base box by running in the terminal the following:
+
+  `vagrant box list`
