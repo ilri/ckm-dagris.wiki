@@ -2,7 +2,7 @@ Once we have cloned the DAGRIS project to our machine, we are now ready to start
 
 Second we will configure the web server on our Virtual Machine to handle custom domains, e.g. http://dagris.local/. This will also be done on the host (actual machine).
 
-# Installing php5-gd library
+# Install php5-gd library
 
 1. The first thing to do here is to log into the Virutal via `vagrant ssh`, but before we can issue the command make sure you are on the root directory of our project.
    * Open the terminal, `Ctrl+Alt+T`
