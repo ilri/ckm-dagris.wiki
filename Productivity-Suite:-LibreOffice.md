@@ -8,3 +8,5 @@ LibreOffice is installed by default on Ubuntu 14.04 so there is no need to insta
 * **Draw**: our drawing and flowcharting application 
 * **Base**: our database and database frontend, and 
 * **Math:** for editing mathematics
+
+You can easily access these application from the **Unity Dash**, `Super` and then type the name of the application.
