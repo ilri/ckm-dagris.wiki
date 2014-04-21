@@ -2,7 +2,7 @@ Once we have cloned the DAGRIS project to our machine, we are now ready to start
 
 Second we will configure the web server on our Virtual Machine to handle custom domains, e.g. http://dagris.local/. This will also be done on the host (actual machine).
 
-# Install php5-gd library
+## Install php5-gd library
 
 1. The first thing to do here is to log into the Virutal via `vagrant ssh`, but before we can issue the command make sure you are on the root directory of our project.
    * Open the terminal, `Ctrl+Alt+T`
@@ -13,7 +13,7 @@ Second we will configure the web server on our Virtual Machine to handle custom 
 
    `sudo apt-get install php5-gd`
 
-# Install Drush
+## Install Drush
 
 1. First install [Composer](https://getcomposer.org/), a dependency manager for PHP, while still logged into the virtual server: 
    * run the command, `curl -sS https://getcomposer.org/installer | php`
@@ -28,7 +28,7 @@ source $HOME/.bashrc`
    * run the command, `composer global require drush/drush:6.*`
    * once this finishes, check to see if drush is installed by simply running the command, `drush` which will list all of the drush command in the terminal.
 
-# Configure Web Server(Apache)
+## Configure Web Server(Apache)
 
 In order for the web server to handle requests with custom local domains, e.g. http://dagris.local/, we need to configure it. 
 
@@ -50,9 +50,9 @@ In order for the web server to handle requests with custom local domains, e.g. h
 3. Next step is to restart the Apache2 web server so our new configuration would be picked up:
   * run command, `sudo service apache2 restart`
 
-# Edit `/etc/hosts` on Host Machine
+## Edit `/etc/hosts` on Host Machine
 
-This is required so as to point the requests that we make on our machine to route to the virtual machine to a certain IP address.
+This is required so as to route the requests that we make on our machine to our virtual machine.
 
 1. Open a terminal, `Ctrl+Alt+T`.
 2. Run command, `sudo gedit /etc/hosts`, which opens up the `hosts` file in [gedit](https://wiki.gnome.org/Apps/Gedit) the default text editor on Ubuntu Desktop OS.
@@ -60,6 +60,6 @@ This is required so as to point the requests that we make on our machine to rout
   `192.168.33.10   dagris.local`
 4. Save `Ctrl+S`, and close file.
 
-To check if everything works, open a web browser on your machine and point it to `http://dagris.local`. This should bring up the Drupal initial install page but please don't install it just yet. See [Installing Drupal on Virtual Machine]() next. 
+To check if everything works, open a web browser on your machine and point it to `http://dagris.local`. This should bring up the Drupal initial install page but please don't install it just yet. See [Installing Drupal on Virtual Machine](https://github.com/ilri/DAGRIS/wiki/Install-Drupal-on-Virtual-Machine) next. 
 
  
