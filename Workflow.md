@@ -37,7 +37,13 @@ So to a commit your changes run in the terminal
 
 ## Commit Messages
 
-For the initial commit we added a simple commit message `"Initial Commit"` in keeping with tradition. However, commits are very important and can be linked issued opened on GitHub. This feature would be a key aspect on implementing Scrum using GitHub features. 
+For the initial commit we added a simple commit message `"Initial Commit"` in keeping with tradition. However, commits are very important and can be linked issued opened on GitHub. This feature would be a key aspect on implementing Scrum using GitHub features.
+
+We reference an issue with in commit messages as follows:
+
+`git commit -am "Install and Configure Drupal to support Multisites #23"`
+
+This commit, as indicated by the text, installs and configures Drupal which is a task identified by issue number `#23`. So every commit we make to the repository should **always** be associated with a task which intern is related to a **Sprint Backlog Item**. A **Sprint Backlog Item** is a selected **Product Backlog Item** for a particular sprint. This would be further explained below in the [Issues]() section.
 
 ## Pull before you Push
 
@@ -50,6 +56,12 @@ For the initial commit we added a simple commit message `"Initial Commit"` in ke
 # GitHub Scrum
 
 ## Issues
+
+With the DAGRIS project we have introduced three new more types of labels;
+
+* Project Backlog Items:
+* Sprint Backlog Items:
+* Tasks:
 
 ## Project Backlog
 
