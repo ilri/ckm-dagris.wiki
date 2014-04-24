@@ -13,6 +13,8 @@ Commit Messages
 
 Branching
 
+Conflicts
+
 Merging
 
 ## GitHub Scrum
