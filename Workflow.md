@@ -43,9 +43,15 @@ We reference an issue with in commit messages as follows:
 
 `git commit -am "Install and Configure Drupal to support Multisites #23"`
 
-This commit, as indicated by the text, installs and configures Drupal which is a task identified by issue number `#23`. So every commit we make to the repository should **always** be associated with a task which intern is related to a **Sprint Backlog Item**. A **Sprint Backlog Item** is a selected **Product Backlog Item** for a particular sprint. This would be further explained below in the [Issues]() section.
+This commit, as indicated by the text, installs and configures Drupal which is a task identified by issue number `#23`. So every commit we make to the repository should **always** be associated with a task which intern is related to a **Sprint Backlog Item**. A **Sprint Backlog Item** is a selected **Product Backlog Item** for a particular sprint. This would be further explained below in the [Issues](https://github.com/ilri/DAGRIS/wiki/Workflow#issues) section.
 
 ## Pull before you Push
+
+The cardinal rule of any git based workflow is:
+
+> Pull before you Push
+
+This takes care of a major issue; multiple changes to the same file otherwise know as [conflicts](https://github.com/ilri/DAGRIS/wiki/_preview#conflicts), that arise while working a team environment. The main problem that this illuminates is the issue of 
 
 ## Branching
 
