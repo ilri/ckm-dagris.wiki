@@ -3,13 +3,40 @@ This section of the Wiki describes how we plan to do work on this Project. It fi
 
 ## Git/GitHub Workflow 
 
-Adding Project to Git
+**Adding Project to Git**
+A local git is created when project files are added to git by issuing this command in the terminal: (assuming you are in the project root directory)
 
-Adding Remote GitHub Repository
+`git init`
 
-Pull before you Push
+The repository would be placed in a `.git` ( a '.' before a directory name in Linux means it's a hidden folder) directory. At this stage you have an empty repository. To add all your project files run the following command:
+
+`git add .` 
+
+The '.' here signifies all files to be added to the repository. You can also add files individually as follows:
+
+ * `git add README.md` adds a single file to the repository
+ * `git add sites/*` adds an entire directory with everything in it
+
+Now all files have been added to git but they haven't been committed yet, we will look into that later.
+
+**Adding Remote GitHub Repository**
+
+A **Remote** is a repository that is not located on the development machine. Usually this is located online on GitHub, e.g. [DAGRIS](https://github.com/ilri/DAGRIS). To add this reference to our local git repository run the following command:
+
+`git remote add origin git@github.com:ilri/DAGRIS.git`
+
+This adds the GitHub DAGRIS repository as our `origin` named remote repository. We can have several remote repositories but this would be enough for our purposes. The label `origin` is usually given to the main remote repository.
+
+**Committing Your Changes**
+Now that we have all our project files added to the repository, and that we have referenced a remote repository; it's time to commit our changes to git. Committing to git is similar to checking in work you done in a day and signing it.
+
+So to a commit your changes run in the terminal 
+
+`git commit -a -m "Initial Commit"`
 
 Commit Messages
+
+Pull before you Push
 
 Branching
 
