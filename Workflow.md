@@ -1,9 +1,9 @@
 This section of the Wiki describes how we plan to do work on this Project. It first describes a normal Git/GitHub workflow and then builds on that to incorporate the concepts of Scrum for managing the project.
 
 
-## Git/GitHub Workflow 
+# Git/GitHub Workflow 
 
-**Adding Project to Git**
+## Adding Project to Git
 A local git is created when project files are added to git by issuing this command in the terminal: (assuming you are in the project root directory)
 
 `git init`
@@ -19,7 +19,7 @@ The '.' here signifies all files to be added to the repository. You can also add
 
 Now all files have been added to git but they haven't been committed yet, we will look into that later.
 
-**Adding Remote GitHub Repository**
+## Adding Remote GitHub Repository
 
 A **Remote** is a repository that is not located on the development machine. Usually this is located online on GitHub, e.g. [DAGRIS](https://github.com/ilri/DAGRIS). To add this reference to our local git repository run the following command:
 
@@ -27,33 +27,34 @@ A **Remote** is a repository that is not located on the development machine. Usu
 
 This adds the GitHub DAGRIS repository as our `origin` named remote repository. We can have several remote repositories but this would be enough for our purposes. The label `origin` is usually given to the main remote repository.
 
-**Committing Your Changes**
+## Committing Your Changes
+
 Now that we have all our project files added to the repository, and that we have referenced a remote repository; it's time to commit our changes to git. Committing to git is similar to checking in work you done in a day and signing it.
 
 So to a commit your changes run in the terminal 
 
 `git commit -a -m "Initial Commit"`
 
-Commit Messages
+## Commit Messages
 
-Pull before you Push
+## Pull before you Push
 
-Branching
+## Branching
 
-Conflicts
+## Conflicts
 
-Merging
+## Merging
 
-## GitHub Scrum
+# GitHub Scrum
 
-Issues
+# Issues
 
-Project Backlog
+# Project Backlog
 
-Scrum Backlog
+# Scrum Backlog
 
-Task
+# Task
 
-Associate Commits with Tasks
+# Associate Commits with Tasks
 
-Closing Issues via Commit Messages
+# Closing Issues via Commit Messages
