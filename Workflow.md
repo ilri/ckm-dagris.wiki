@@ -29,13 +29,15 @@ This adds the GitHub DAGRIS repository as our `origin` named remote repository. 
 
 ## Committing Your Changes
 
-Now that we have all our project files added to the repository, and that we have referenced a remote repository; it's time to commit our changes to git. Committing to git is similar to checking in work you done in a day and signing it.
+Now that we have all our project files added to the repository and referenced a remote repository; it's time to commit our changes to git. Committing to git is similar to checking in work you done in a day and signing it in.
 
 So to a commit your changes run in the terminal 
 
 `git commit -a -m "Initial Commit"`
 
 ## Commit Messages
+
+For the initial commit we added a simple commit message `"Initial Commit"` in keeping with tradition. However, commits are very important and can be linked issued opened on GitHub. This feature would be a key aspect on implementing Scrum using GitHub features. 
 
 ## Pull before you Push
 
@@ -47,14 +49,14 @@ So to a commit your changes run in the terminal
 
 # GitHub Scrum
 
-# Issues
+## Issues
 
-# Project Backlog
+## Project Backlog
 
-# Scrum Backlog
+## Scrum Backlog
 
-# Task
+## Task
 
-# Associate Commits with Tasks
+## Associate Commits with Tasks
 
-# Closing Issues via Commit Messages
+## Closing Issues via Commit Messages
