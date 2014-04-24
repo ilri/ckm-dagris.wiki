@@ -1,6 +1,5 @@
 This section of the Wiki describes how we plan to do work on this Project. It first describes a normal Git/GitHub workflow and then builds on that to incorporate the concepts of Scrum for managing the project.
 
-
 # Git/GitHub Workflow 
 
 ## Adding Project to Git
@@ -45,17 +44,34 @@ We reference an issue with in commit messages as follows:
 
 This commit, as indicated by the text, installs and configures Drupal which is a task identified by issue number `#23`. So every commit we make to the repository should **always** be associated with a task which intern is related to a **Sprint Backlog Item**. A **Sprint Backlog Item** is a selected **Product Backlog Item** for a particular sprint. This would be further explained below in the [Issues](https://github.com/ilri/DAGRIS/wiki/Workflow#issues) section.
 
-## Pull before you Push
+## Branching and Merging
 
-The cardinal rule of any git based workflow is:
+A Git branch is a copy of the original set of files in the repository (or a copy of a copy) that can be maintained along side the original set or other copies. With branches users can:
 
-> Pull before you Push
+* **Switch from one branch to another**: e.g. `git checkout sprint01` takes the person to the **sprint01** code base from whatever branch s/he is on. The new branch could include a different set of files than the original branch commonly referred to as the **master** branch.
 
-This takes care of a major issue; multiple changes to the same file otherwise know as [conflicts](https://github.com/ilri/DAGRIS/wiki/_preview#conflicts), that arise while working a team environment. The main problem that this illuminates is the issue of 
+* **Merge one branch with another** : e.g. while on **master** branch one could merge the changes from **sprint01** by running this command, `git merge sprint01`. [Branching and Merging](http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging) are two of the strengths of git and we will be using them in our daily workflow.
 
-## Branching
+Although you can do several other things with branches, the two thing mentioned above are more or less the two things we will concern ourselves with.
 
-## Conflicts
+Branches can exist both on local and remote repository. However, you can have more local branches that you have on your remotes or vice versa. There is no hard and fast rule that states you need to have the same branches on both sides, but it usually always is the case. 
+
+You can also pull from or push to a specific remote repository. However, you can only commit to a remote branch from a local branch of the same exact name, i.e. while you are on the **sprint01** branch you can pull from `origin sprint01` as follows:
+
+`git pull origin sprint01`
+
+and similarly push to `origin sprint01`
+
+`git push origin sprint01`
+
+however, this will not be acceptable to git
+
+`git push origin master`
+
+## Merge Conflicts
+
+If you changed the same part of the same file differently in the two branches you’re merging together, Git won’t be able to merge them cleanly.
+
 
 ## Merging
 
