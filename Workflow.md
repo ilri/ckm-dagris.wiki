@@ -1,6 +1,14 @@
-This section of the Wiki describes how we plan to do work on this Project. It first describes a normal Git/GitHub workflow and then builds on that to incorporate the concepts of Scrum for managing the project.
+This section of the Wiki describes how we plan to do work on this Project. The first section, Git Basics, describes git concepts that are part of any git based workflow. Then the next section, git workflow describes the workflow we are to adopt for this project. Finally, an alter version of Scrum, i.e., Github Scrum is described which is what we would be following to manage our project.
 
-# Git/GitHub Workflow 
+Please consider the contents of this is page as a very concise introduction to the world of Git. For further broadening you knowledge and skills be sure to read the following resources:
+
+* [Git documentation](http://git-scm.com/doc)
+* [Official **Pro Git** book (free online)](http://git-scm.com/book)
+* [Atlassian Git Tutorials](https://www.atlassian.com/git)
+* [Git Workflows book by Yan Pritzker](http://documentup.com/skwp/git-workflows-book)
+* [Git Cheatsheet from GitHub](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+
+# Git Basics 
 
 ## Adding Project to Git
 A local git is created when project files are added to git by issuing this command in the terminal: (assuming you are in the project root directory)
@@ -70,10 +78,21 @@ however, this will not be acceptable to git
 
 ## Merge Conflicts
 
-If you changed the same part of the same file differently in the two branches you’re merging together, Git won’t be able to merge them cleanly.
+Merges don't always happen error free. If you changed the same part of the same file differently in the two branches you’re trying to merge together, Git won’t be able to merge them cleanly. This is called a _Merge Conflict_. To resolve a merge conflict git provides us with a set of tools. My personal choice is, [Meld](http://meldmerge.org/), a visual diff and merge tool targeted at developers. To install `meld` on your system.
 
+`sudo apt-get install meld`
 
-## Merging
+Using this tool one could visually make changes to conflicting files and then save them for committing.
+
+## Pull --rebase
+
+**Always push before you pull!**. This make sure changes that were made by someone else that currently is not found in your local repository to be included first. However, a regular pull from a remote would sometimes need to do an automatic merge commit. These kind of commits can actually be avoided by using a `pull --rebase`, since they do not convey any useful information to others. 
+
+Git allows us to override the default behavior of a `git pull` command by `git pull --rebase` as follows:
+
+`git config --global --bool pull.rebase true` 
+
+  
 
 # GitHub Scrum
 
