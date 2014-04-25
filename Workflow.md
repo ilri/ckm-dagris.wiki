@@ -105,7 +105,27 @@ This particular workflow is applicable only to the `master` branch. Team Members
 
 1. The [DAGRIS](https://github.com/ilri/DAGRIS) project central repository is already created on GitHub.
 2. Clone that, `git clone git@github.com:ilri/DAGRIS.git` to your local machine.
-3. Create a feature branch more specifically a [task]() branch
+3. Create a feature branch more specifically a [task](https://github.com/ilri/DAGRIS/wiki/Workflow#task) branch, `git checkout -b task-231-feature-to-implement`.
+4. Once a meaningful amount of work is done, usually at the end of each day, the developer pushes his/her changes to the feature branch on the remote, `git push -u origin task-231-feature-to-implement`.
+
+   If a feature(task) spans over several days of work, step 4 is done several times.
+
+   **Note:** For each commit the [commit message links](https://github.com/ilri/DAGRIS/wiki/Workflow#commit-messages) to a certain issue opened on GitHub, normally a task.
+
+5.  When the developer finishes up work a feature, he/she merges the feature branch to the master branch:
+(after making the last push to the feature branch on the remote)
+
+`git checkout master`
+
+This would switch to the master branch also moving the file system to the state the master branch is in, then the developer needs to do a pull request:
+
+`git pull`
+
+Then would merge the branch to the master as follows:
+
+`git merge task-231-feature-to-implement`
+
+This will merge all the changes from the `task-231-feature-to-implement` branch into the master one. Then this would be pushed to the master page. It might be a good idea to do a pull first.
 
 # GitHub Scrum
 
