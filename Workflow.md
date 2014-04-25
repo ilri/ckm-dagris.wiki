@@ -125,24 +125,30 @@ Then would merge the branch to the master as follows:
 
 `git merge task-231-feature-to-implement`
 
-This will merge all the changes from the `task-231-feature-to-implement` branch into the master one. Then this would be pushed to the master page. It might be a good idea to do a pull first.
+This will merge all the changes from the `task-231-feature-to-implement` branch into the master one. Then this would be pushed to the master branch:(It might be a good idea to do a pull first.)
+
+`git push origin master`
+
 
 # GitHub Scrum
-
-## Issues
-
-With the DAGRIS project we have introduced three new more types of labels;
-
-* Project Backlog Items:
-* Sprint Backlog Items:
-* Tasks:
+This  section describes an adaptation of Scrum to GitHub. The main idea behind this approach is that by creating three new issue types; Project Backlog Items, Sprint Backlog Items and Tasks, we would be able to maintain a list for each new issue type.
 
 ## Project Backlog
+A list Project Backlog Items would comprise the Project Backlog. This list contains the main features to be implemented on a granular level. This list is more or less already defined in the **Objectives** section of DAGRIS Drupal Porting Project Terms of Reference.
 
 ## Scrum Backlog
+A Scrum Backlog contains list of Scrum Backlog Items that breakdown the more granular Project Backlog items that the development has chosen to implement in a specific sprint.
 
-## Task
+## Tasks
+A task is the smallest element of work, usually to be completed within a day. One or more tasks would define to a single Sprint Backlog Item. Tasks are referenced in each git commit message.
 
 ## Associate Commits with Tasks
+To associate tasks with commits, include the issue reference number in your commit message as follow:
+
+`git commit -am "Implement the multiple domain support #35"` The `#35` is reference to the issue number.
 
 ## Closing Issues via Commit Messages
+
+In order to close an issue via a commit message you can a key word before the issue reference in your commit message as follow:
+
+`git commit -am "Implement the multiple domain support closes #35"` you can also use the `fixes` keyword when the task is related to a bug.
