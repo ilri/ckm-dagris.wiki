@@ -92,7 +92,20 @@ Git allows us to override the default behavior of a `git pull` command by `git p
 
 `git config --global --bool pull.rebase true` 
 
-  
+# Git Workflow
+
+Although, we can pick and of the well known Git based workflows out there, for the purpose of this project a [centralized workflow](https://www.atlassian.com/git/workflows#!workflow-centralized) would fit the bill. A summary of this approach would be as follows:
+
+1. A central repository is created.
+2. Members of the development team clone this central repository.
+3. Each person works on their own feature locally.
+4. Once done with a feature, the team member would push his/her changes to remote repository only after pulling (technically a `pull --rebase`) first.
+
+This particular workflow is applicable only to the `master` branch. Team Members are encourage to create branches both locally and remotely for the purposes of implementing each feature. So a typical workflow with the a more concrete example would go as follows:
+
+1. The [DAGRIS](https://github.com/ilri/DAGRIS) project central repository is already created on GitHub.
+2. Clone that, `git clone git@github.com:ilri/DAGRIS.git` to your local machine.
+3. Create a feature branch more specifically a [task]() branch
 
 # GitHub Scrum
 
