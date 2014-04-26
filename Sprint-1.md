@@ -119,3 +119,54 @@ Once you are done adding those domains, you can see that all four sites are now 
 * http://vnm.dagris.local
 
 This concludes the installation and preliminary configuration of Domain Access, that enables the Multi-Site feature request.
+
+## Commit changes made to Git
+
+The last thing to do is commit our changes to git and push them to our GitHub remote repo. This should also include the newly created branches as well.
+
+** To Commit changes locally:
+
+1. Open the terminal, `Ctrl+Alt+T`.
+2. Move to you project folder, `cd Projects/durpal/DAGRIS`.
+3. See what has been done, `git status`
+4. You will see that there are two folder that have been added but not tracked by git: 
+
+   ```
+# On branch task-7
+# Untracked files:
+#   (use "git add <file>..." to include in what will be committed)
+#
+#	sites/all/modules/admin_menu/
+#	sites/all/modules/domain/
+   ```
+5. So we need to add those to git: `git add .`, the dot tells git to add everything that has not been added.
+6. Then we'll do our commit: `git commit -am "Install and Configure Domain Access Closes #7"` 
+
+**Note:** The `Closes #7` means that we're automatically closing the task we've been working on that, is [Install and Configure Domain Access Module #7](https://github.com/ilri/DAGRIS/issues/7).
+
+** Merge the `task-7` branch to the `sprint-1` branch
+
+1. Open the terminal, `Ctrl+Alt+T`.
+2. Move to you project folder, `cd Projects/durpal/DAGRIS`.
+3. Switch to Sprint-1 branch, `git checkout sprint-1`.
+4. Merge Task-7 branch to Sprint-1 branch, `git merge task-7`.
+5. See the changes, `git log` you will see our latest commit at the top.
+
+## Push our Local Branches
+
+1. Open the terminal, `Ctrl+Alt+T`.
+2. Move to you project folder, `cd Projects/durpal/DAGRIS`.
+3. We should always do a pull first but since the branches are only found locally now, we can just push:
+
+  `git push -u origin sprint-1`
+
+   and of course our `task-7` branch as well:
+
+   `git checkout task-7`
+  
+   `git push -u origin task-7`
+
+This should seal the deal!
+
+
+
