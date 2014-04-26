@@ -23,3 +23,4 @@ We will be using this wiki for documenting everything we do during the developme
   * [Productivity Suite: LibreOffice](https://github.com/ilri/DAGRIS/wiki/Productivity-Suite:-LibreOffice)
 3. [Workflow](https://github.com/ilri/DAGRIS/wiki/Workflow)
 4. [Development](https://github.com/ilri/DAGRIS/wiki/Development)
+  * [Sprint 1](https://github.com/ilri/DAGRIS/wiki/Sprint-1)
