@@ -22,3 +22,4 @@ We will be using this wiki for documenting everything we do during the developme
   * [IDE: Netbeans](https://github.com/ilri/DAGRIS/wiki/IDE:-Netbeans)
   * [Productivity Suite: LibreOffice](https://github.com/ilri/DAGRIS/wiki/Productivity-Suite:-LibreOffice)
 3. [Workflow](https://github.com/ilri/DAGRIS/wiki/Workflow)
+4. [Development](https://github.com/ilri/DAGRIS/wiki/Development)
