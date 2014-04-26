@@ -27,7 +27,7 @@ These are the basic steps we'll take every time we want to start up our VM, log 
 
 ## Download Domain Access Module:
 
-1. Go through the [Basic Steps]().
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
 2. Download the domain access module, `drush dl domain`
 
 This will download the Domain Access module suite. Before you can enable the modules, however, there is some ground work we need to do.
@@ -50,7 +50,7 @@ You need to make sure that you machine would be able to route the country domain
 
 ** Instruct VM to handle the sub-domains
 
-1. Go through the [Basic Steps]()
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
 3. Open the `/etc/hosts` file of the host, `sudo vim /etc/hosts`.
 4. Add the following line right under the previously added entry, `127.0.0.1 dagris.local` the following three (you can add others later):
 
@@ -69,6 +69,53 @@ You need to make sure that you machine would be able to route the country domain
 
 As reference you can read the `INSTALL.txt` file in the root directory of the Domain Access module.
 
-1. 
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
+2. Enable the Domain Access suite using Drush: `drush en domain* --uri="http://dagris.local/"`
+3. This might give out errors but no worries! To enable Domain Access we need to reference Domain Access' own `settings.inc`. In order to do that open up the project files on you machine with your favorite editor, mine is [SublimeText 3](http://www.sublimetext.com/3) and the open the file `sites/default/settings.php` and include the following line at the end of the file:
 
+```
+/**
+ * Add the domain module setup routine.
+ */
+include DRUPAL_ROOT . '/sites/all/modules/domain/settings.inc';
+```
+4. We need to clear our Drupal cache at this point, run the following: `drush cc`.
+5. To make sure the `domain` module is installed properly you can run: `drush pmi domain`, this will output the status of the module.
 
+So now we've installed Domain Access, it time to configure it.
+
+## Configure Domain Access
+
+Before we can go into that, we will diverge and install one useful module and disable one core module. The module to be installed is the [Admin Menu](https://drupal.org/project/admin_menu) that is very useful for navigating our Drupal backend when logged in as an Admin. So install Admin Menu:
+
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
+2. Download the module using Drush, `drush dl admin_menu`.
+3. Enable the module, `drush en admin_menu`.
+4. Disable the core `Toolbar` module (has the same function as Admin Menu but the latter is better), `drush dis toolbar`.
+
+Now coming back to our main task here, lets configure Domain Access to handle our 3 new domains: `eth.dagris.local`, `ken.dagris.local` and `vnm.dagris.local`. 
+
+1. Using you browser, go to `http://dagris.local/`.
+2. Log in, using the admin credentials, User: admin, Pass: pass.
+3. Once logged in the our new and shinny Admin Menu, navigate to  `Structure > Domain > Create Domain`.
+4. First create the domain for Ethiopia:
+  *  **Domain:** eth.dagris.local
+  *  **Name:** DAGRIS Ethiopia
+  *  Keep everything else the same.
+5. Save the domain record using the button at the bottom of the form.
+
+This creates the domain for the Ethipian DAGRIS site, please do the same for the Kenyan and Vietnamese ones. Alternatively you can use Drush to add the domains as follows:
+
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
+2. Run the following commands: 
+   * `drush domain-add ken.dagris.local 'DAGRIS Kenya'`
+   * `drush domain-add vnm.dagris.local 'DAGRIS Vietnam'`
+
+Once you are done adding those domains, you can see that all four sites are now active by navigating to the following links using your browser:
+
+* http://dagris.local
+* http://eth.dagris.local
+* http://ken.dagris.local
+* http://vnm.dagris.local
+
+This concludes the installation and preliminary configuration of Domain Access, that enables the Multi-Site feature request.
