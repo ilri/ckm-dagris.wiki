@@ -1,0 +1,1 @@
+This page will discuss all the work that is to be done in the first Sprint in as much detail as possible.
