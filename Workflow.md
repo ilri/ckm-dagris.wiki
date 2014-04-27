@@ -92,25 +92,26 @@ Git allows us to override the default behavior of a `git pull` command by `git p
 
 `git config --global --bool pull.rebase true` 
 
-# GitHub Workflow
+# Workflow - GitHub Flow
 
-Although, we can pick and of the well known Git based workflows out there, for the purpose of this project a [centralized workflow](https://www.atlassian.com/git/workflows#!workflow-centralized) would fit the bill. A summary of this approach would be as follows:
+You are highly encouraged to go through the ["Understanding the GitHub Flow"](https://guides.github.com/introduction/flow/index.html) page. We will be adopting that workflow to our project since it's very well supported in GitHub.
 
-1. A central repository is created.
-2. Members of the development team clone this central repository.
-3. Each person works on their own feature locally.
-4. Once done with a feature, the team member would push his/her changes to remote repository only after pulling (technically a `pull --rebase`) first.
+GitHub Flow is primarily based on the concept of branching to implement features and when features are completed the feature implementer opens up a [pull request](https://help.github.com/articles/using-pull-requests), that members of the team can review and merge to the primary branch. This very clean cycle helps teams keep track of changes being made to the primary branch while allowing developers to create branches that they can work with and experiment with the changes that they have made without affecting other people's work. 
 
-This particular workflow is applicable only to the `master` branch. Team Members are encourage to create branches both locally and remotely for the purposes of implementing each feature. So a typical workflow with the a more concrete example would go as follows:
+A typical workflow with the a more concrete example would go as follows:
 
 1. The [DAGRIS](https://github.com/ilri/DAGRIS) project central repository is already created on GitHub.
 2. Clone that, `git clone git@github.com:ilri/DAGRIS.git` to your local machine.
-3. Create a feature branch more specifically a [task](https://github.com/ilri/DAGRIS/wiki/Workflow#task) branch, `git checkout -b task-231-feature-to-implement`.
-4. Once a meaningful amount of work is done, usually at the end of each day, the developer pushes his/her changes to the feature branch on the remote, `git push -u origin task-231-feature-to-implement`.
+3. Create a feature branch more specifically a [task](https://github.com/ilri/DAGRIS/wiki/Workflow#task) branch, `git checkout -b task-231-feature-to-implement`. You can also just name your branch as `task-231` for the sake of brevity. 
+4. Once a meaningful amount of work is done, usually at the end of each day, the developer commits his/her changes to the task branch, 
+  
+  `git commit -am "Message of what has been done. #231". 
 
-   If a feature(task) spans over several days of work, step 4 is done several times.
+   `#231` is a reference to the task.
 
-   **Note:** For each commit the [commit message links](https://github.com/ilri/DAGRIS/wiki/Workflow#commit-messages) to a certain issue opened on GitHub, normally a task.
+5. After one or more several commits if the feature described under the task is done, then the developer makes the last commit of the task, with appropriate message to auto close/fix the task.
+
+  `git commit -am "Message of what has been done. closes #231".
 
 5.  When the developer finishes up work a feature, he/she merges the feature branch to the master branch:
 (after making the last push to the feature branch on the remote)
