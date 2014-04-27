@@ -92,7 +92,7 @@ Git allows us to override the default behavior of a `git pull` command by `git p
 
 `git config --global --bool pull.rebase true` 
 
-# Git Workflow
+# GitHub Workflow
 
 Although, we can pick and of the well known Git based workflows out there, for the purpose of this project a [centralized workflow](https://www.atlassian.com/git/workflows#!workflow-centralized) would fit the bill. A summary of this approach would be as follows:
 
@@ -136,11 +136,11 @@ This  section describes an adaptation of Scrum to GitHub. The main idea behind t
 ## Project Backlog
 A list Project Backlog Items would comprise the Project Backlog. This list contains the main features to be implemented on a granular level. This list is more or less already defined in the **Objectives** section of DAGRIS Drupal Porting Project Terms of Reference.
 
-## Scrum Backlog
-A Scrum Backlog contains list of Scrum Backlog Items that breakdown the more granular Project Backlog items that the development has chosen to implement in a specific sprint.
+## Sprints
+Sprints will be represented as [milestones](https://github.com/ilri/DAGRIS/issues/milestones) in GitHub. Each Task will be defined under a milestone, i.e. a task is otherwise know as a Sprint Backlog Item. 
 
 ## Tasks
-A task is the smallest element of work, usually to be completed within a day. One or more tasks would define to a single Sprint Backlog Item. Tasks are referenced in each git commit message.
+A task is the smallest element of work, usually to be completed within a day. A task is the same thing as a Sprint Backlog Item as each task is defined within a Sprint. One or more tasks would define to a single Sprint. Tasks are referenced in each git commit message so as to related work done at any given time to a task assigned to the developer.
 
 ## Associate Commits with Tasks
 To associate tasks with commits, include the issue reference number in your commit message as follow:
@@ -151,4 +151,4 @@ To associate tasks with commits, include the issue reference number in your comm
 
 In order to close an issue via a commit message you can a key word before the issue reference in your commit message as follow:
 
-`git commit -am "Implement the multiple domain support closes #35"` you can also use the `fixes` keyword when the task is related to a bug.
+`git commit -am "Implement the multiple domain support closes #35"` you can also use the `fixes` keyword when the task is related to a bug. This automatic closing/fixing happens only when the commit is merged to the main branch, that is in our case only when commits find their way in our `master` branch.
