@@ -107,28 +107,11 @@ A typical workflow with the a more concrete example would go as follows:
   
   `git commit -am "Message of what has been done. #231". 
 
-   `#231` is a reference to the task.
-
 5. After one or more several commits if the feature described under the task is done, then the developer makes the last commit of the task, with appropriate message to auto close/fix the task.
 
   `git commit -am "Message of what has been done. closes #231".
 
-5.  When the developer finishes up work a feature, he/she merges the feature branch to the master branch:
-(after making the last push to the feature branch on the remote)
-
-`git checkout master`
-
-This would switch to the master branch also moving the file system to the state the master branch is in, then the developer needs to do a pull request:
-
-`git pull`
-
-Then would merge the branch to the master as follows:
-
-`git merge task-231-feature-to-implement`
-
-This will merge all the changes from the `task-231-feature-to-implement` branch into the master one. Then this would be pushed to the master branch:(It might be a good idea to do a pull first.)
-
-`git push origin master`
+6. The developer then files a pull request:
 
 
 # GitHub Scrum
