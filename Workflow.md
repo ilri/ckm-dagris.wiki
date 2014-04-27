@@ -111,8 +111,15 @@ A typical workflow with the a more concrete example would go as follows:
 
   `git commit -am "Message of what has been done. closes #231".
 
-6. The developer then files a pull request:
+6. The developer then files a pull request. After commit the change to your local repository, you need to move your entire branch to the remote. To do that:
 
+  `git push -u origin task-231` This will create a branch task-231 on the remote.
+
+  When you do this GitHub would automatically detect that a new branch has been added to the repository and would provide you with the option of sending a pull request.
+
+7. Go to the main [DAGRIS](https://github.com/ilri/DAGRIS) repository page.
+8. Select the branch you want to create a pull request to.
+9. Use the green button with the pull request icon to start your pull request and the follow instructions that come along.
 
 # GitHub Scrum
 This  section describes an adaptation of Scrum to GitHub. The main idea behind this approach is that by creating three new issue types; Project Backlog Items, Sprint Backlog Items and Tasks, we would be able to maintain a list for each new issue type.
@@ -135,4 +142,4 @@ To associate tasks with commits, include the issue reference number in your comm
 
 In order to close an issue via a commit message you can a key word before the issue reference in your commit message as follow:
 
-`git commit -am "Implement the multiple domain support closes #35"` you can also use the `fixes` keyword when the task is related to a bug. This automatic closing/fixing happens only when the commit is merged to the main branch, that is in our case only when commits find their way in our `master` branch.
+`git commit -am "Implement the multiple domain support closes #35"` you can also use the `fixes` keyword when the task is related to a bug. This automatic closing/fixing happens only when the commit is merged to the main branch, i.e. in our case only when commits find their way in to our `master` branch.
