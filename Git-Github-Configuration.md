@@ -4,7 +4,7 @@ The authoritative page for setting up Github access on you machine is found on t
 
 **Setting Git global username and password**
 
-1. Open your terminal, `Ctrl+Alt+T`.
+1. Open your terminal, `Ctrl+Alt+t`.
 2. Set the global git `username` by running the command, `git config --global user.name your_github_username`
 3. Set the global git `email` by running the command, `git config --global user.email your_github_email` 
 
