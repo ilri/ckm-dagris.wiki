@@ -27,7 +27,7 @@ This will download the Domain Access module suite. Before you can enable the mod
 
 You need to make sure that you machine would be able to route the country domains to your VM. You do this in [similar fashion](https://github.com/ilri/DAGRIS/wiki/Configuring-our-Virtual-Server#edit-etchosts-on-host-machine) to how we routed `dagris.local` to our VM.
 
-** Point 3 sub-domains to the VM from Host **
+**Point 3 sub-domains to the VM from Host**
 
 1. Open the terminal, `Ctrl+Alt+T`.
 2. Open the `/etc/hosts` file of the host, `sudo gedit /etc/hosts`.
@@ -39,7 +39,7 @@ You need to make sure that you machine would be able to route the country domain
 
 4. Save `Ctrl+S`, and close file.
 
-** Instruct VM to handle the sub-domains **
+**Instruct VM to handle the sub-domains**
 
 1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
 3. Open the `/etc/hosts` file of the host, `sudo vim /etc/hosts`.
@@ -92,7 +92,10 @@ Now coming back to our main task here, lets configure Domain Access to handle ou
 4. First create the domain for Ethiopia:
   *  **Domain:** eth.dagris.local
   *  **Name:** DAGRIS Ethiopia
-  *  Keep everything else the same.
+  *  Keep everything else the same
+
+    ![Domain Setting](https://github.com/ilri/DAGRIS/blob/master/_wiki/dagris_global.png)
+
 5. Save the domain record using the button at the bottom of the form.
 
 This creates the domain for the Ethipian DAGRIS site, please do the same for the Kenyan and Vietnamese ones. Alternatively you can use Drush to add the domains as follows:
@@ -105,9 +108,20 @@ This creates the domain for the Ethipian DAGRIS site, please do the same for the
 Once you are done adding those domains, you can see that all four sites are now active by navigating to the following links using your browser:
 
 * http://dagris.local
+
+  ![DAGRIS Global](https://github.com/ilri/DAGRIS/blob/master/_wiki/dagris_global.png)
+
 * http://eth.dagris.local
+
+  ![DAGRIS Ethiopia](https://github.com/ilri/DAGRIS/blob/master/_wiki/dagris_eth.png)
+
 * http://ken.dagris.local
+
+  ![DAGRIS Kenya](https://github.com/ilri/DAGRIS/blob/master/_wiki/dagris_ken.sql)
+
 * http://vnm.dagris.local
+
+  ![DAGRIS Vietnam](https://github.com/ilri/DAGRIS/blob/master/_wiki/dagris_vnm.sql)
 
 This concludes the installation and preliminary configuration of Domain Access, that enables the Multi-Site feature request.
 
@@ -129,16 +143,16 @@ This will export your current database to an sql file in the `_db` folder.
 
 ## Commit changes made to Git
 
-The last thing to do is commit our changes to git and push them to our GitHub remote repo. This should also include the newly created branches as well.
+The last thing to do is commit our changes to git and push them to our GitHub remote repo. This should also include the newly created branch as well.
 
-** To Commit changes locally: **
+**To Commit changes locally:**
 
 1. Open the terminal, `Ctrl+Alt+T`.
 2. Move to you project folder, `cd Projects/durpal/DAGRIS`.
 3. See what has been done, `git status`
 4. You will see that there are two folder that have been added but not tracked by git: 
 
-   ```
+   ```shell
 # On branch task-7
 # Untracked files:
 #   (use "git add <file>..." to include in what will be committed)
@@ -151,23 +165,13 @@ The last thing to do is commit our changes to git and push them to our GitHub re
 
 **Note:** The `Closes #7` means that we're automatically closing the task we've been working on that, is [Install and Configure Domain Access Module #7](https://github.com/ilri/DAGRIS/issues/7).
 
-** Merge the `task-7` branch to the `sprint-1` branch **
-
-1. Open the terminal, `Ctrl+Alt+T`.
-2. Move to you project folder, `cd Projects/durpal/DAGRIS`.
-3. Switch to Sprint-1 branch, `git checkout sprint-1`.
-4. Merge Task-7 branch to Sprint-1 branch, `git merge task-7`.
-5. See the changes, `git log` you will see our latest commit at the top.
-
-## Push our Local Branches
+## Push our Local Branch
 
 1. Open the terminal, `Ctrl+Alt+T`.
 2. Move to you project folder, `cd Projects/durpal/DAGRIS`.
 3. We should always do a pull first but since the branches are only found locally now, we can just push:
 
-  `git push -u origin sprint-1`
-
-   and of course our `task-7` branch as well:
+  make sure you are on the `task-7` branch
 
    `git checkout task-7`
   
