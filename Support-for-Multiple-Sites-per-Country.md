@@ -112,6 +112,22 @@ Once you are done adding those domains, you can see that all four sites are now 
 
 This concludes the installation and preliminary configuration of Domain Access, that enables the Multi-Site feature request.
 
+## Export your Database
+
+After finishing up work that affects you database, i.e. a module installation, be sure to always export your database to the `_db` folder using Drush:
+
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
+2. Run the Drush command to export your database, `drush sql-dump > _db/dagris_db.sql`
+
+This will export your current database to an sql file in the `_db` folder.
+
+**Note:** This entails that one should also import the database to Drupal after pulling in new commit as follows:
+
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
+2. Pull the new commit: `git pull origin branch-name`.
+3. Drop your current database, `drush sql-drop`.
+4. Then import the new one, `drush sql-cli < _db/dagris_db.sql`
+
 ## Commit changes made to Git
 
 The last thing to do is commit our changes to git and push them to our GitHub remote repo. This should also include the newly created branches as well.
