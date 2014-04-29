@@ -27,7 +27,7 @@ This will download the Domain Access module suite. Before you can enable the mod
 
 You need to make sure that you machine would be able to route the country domains to your VM. You do this in [similar fashion](https://github.com/ilri/DAGRIS/wiki/Configuring-our-Virtual-Server#edit-etchosts-on-host-machine) to how we routed `dagris.local` to our VM.
 
-** Point 3 sub-domains to the VM from Host
+** Point 3 sub-domains to the VM from Host **
 
 1. Open the terminal, `Ctrl+Alt+T`.
 2. Open the `/etc/hosts` file of the host, `sudo gedit /etc/hosts`.
@@ -39,7 +39,7 @@ You need to make sure that you machine would be able to route the country domain
 
 4. Save `Ctrl+S`, and close file.
 
-** Instruct VM to handle the sub-domains
+** Instruct VM to handle the sub-domains **
 
 1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
 3. Open the `/etc/hosts` file of the host, `sudo vim /etc/hosts`.
@@ -64,7 +64,7 @@ As reference you can read the `INSTALL.txt` file in the root directory of the Do
 2. Enable the Domain Access suite using Drush: `drush en domain* --uri="http://dagris.local/"`
 3. This might give out errors but no worries! To enable Domain Access we need to reference Domain Access' own `settings.inc`. In order to do that open up the project files on you machine with your favorite editor, mine is [SublimeText 3](http://www.sublimetext.com/3) and the open the file `sites/default/settings.php` and include the following line at the end of the file:
 
-```
+```php
 /**
  * Add the domain module setup routine.
  */
@@ -131,7 +131,7 @@ This will export your current database to an sql file in the `_db` folder.
 
 The last thing to do is commit our changes to git and push them to our GitHub remote repo. This should also include the newly created branches as well.
 
-** To Commit changes locally:
+** To Commit changes locally: **
 
 1. Open the terminal, `Ctrl+Alt+T`.
 2. Move to you project folder, `cd Projects/durpal/DAGRIS`.
@@ -151,7 +151,7 @@ The last thing to do is commit our changes to git and push them to our GitHub re
 
 **Note:** The `Closes #7` means that we're automatically closing the task we've been working on that, is [Install and Configure Domain Access Module #7](https://github.com/ilri/DAGRIS/issues/7).
 
-** Merge the `task-7` branch to the `sprint-1` branch
+** Merge the `task-7` branch to the `sprint-1` branch **
 
 1. Open the terminal, `Ctrl+Alt+T`.
 2. Move to you project folder, `cd Projects/durpal/DAGRIS`.
