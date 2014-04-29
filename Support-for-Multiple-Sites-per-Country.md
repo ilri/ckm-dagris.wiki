@@ -2,10 +2,9 @@ This feature can be implemented using the [Domain Access](http://www.drupal.org/
 
 > The **Domain Access** project is a suite of modules that provide tools for running a group of affiliated sites from one Drupal installation and a single shared database. The module allows you to share users, content, and configurations across a group of sites.
 
-Task #7 - Install and Configure Domain Access Module handles the installation and configuration of the domain access. To start work on the task, we need to create two branches:
+Task #7 - Install and Configure Domain Access Module handles the installation and configuration of the domain access. To start work on the task, we need to create a branch for our task:
 
- * sprint-1 - This will be where all the tasks under Sprint 1 will be branched from
- * task-7 - The specific branch where that task would be implemented, it is branched from the `sprint-1` branch not the `master`.
+ * task-7 - The specific branch where that task would be implemented, it is branched from `master`.
 
 ## Basic Steps
 
