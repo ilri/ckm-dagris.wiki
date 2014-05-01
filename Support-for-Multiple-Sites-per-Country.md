@@ -94,7 +94,7 @@ Now coming back to our main task here, lets configure Domain Access to handle ou
   *  **Name:** DAGRIS Ethiopia
   *  Keep everything else the same
 
-    ![Domain Setting](https://github.com/ilri/DAGRIS/raw/master/_wiki/dagris_global.png)
+    ![Domain Setting](https://github.com/ilri/DAGRIS/raw/master/_wiki/dagris_domain_info.png)
 
 5. Save the domain record using the button at the bottom of the form.
 
