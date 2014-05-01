@@ -12,5 +12,5 @@ Now that we have been able to successfully configure our git/github settings. It
    The last directory is automatically created when we clone the DAGRIS project.
 
 3. Now that we have our project folder structure, go to our base folder by running the command, `cd Projects/drupal/`
-4. Then finally to clone the git repository to our machine, run `git@github.com:ilri/DAGRIS.git`
+4. Then finally to clone the git repository to our machine, run `git clone git@github.com:ilri/DAGRIS.git`
 5. This will create a directory **DAGRIS** in our drupal folder containing the entire code base of the project including our `Vagrantfile`.
