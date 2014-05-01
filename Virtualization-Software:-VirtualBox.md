@@ -9,5 +9,6 @@ To install VirtualBox on your [Ubuntu OS](https://github.com/ilri/DAGRIS/wiki/Op
 
 3. Once the download finishes, Open the terminal `Ctrl+Alt+T`.
 4. Then run the `.deb` installer (normally downloaded to your *Downloads* folder), `sudo dpkg -i Downloads/virtualbox-4.3_4.3.10-93012~Ubuntu~raring_amd64.deb` assuming you've downloaded the AMD64 version.
-5. Once the installation finishes, make sure VirtualBox is installed by searching for it on [Unity Dash](http://en.wikipedia.org/wiki/Unity_(user_interface)). Easily done by hitting the `Super` key and trying `VirtualBox`.
+5. The installation may not finish with a success, Ubuntu will complain about missing dependencies, to install those dependencies: `sudo apt-get -f install`.
+6. Once the installation finishes, make sure VirtualBox is installed by searching for it on [Unity Dash](http://en.wikipedia.org/wiki/Unity_(user_interface)). Easily done by hitting the `Super` key and trying `VirtualBox`.
 
