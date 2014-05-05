@@ -2,7 +2,7 @@ This feature is implemented through several tasks.
 
 * [Install Views Module #10](https://github.com/ilri/DAGRIS/issues/10)
 * [Define content creation forms #8](https://github.com/ilri/DAGRIS/issues/8)
-* [Define Taxonomies]
+* [Define Taxonomies]()
 
 # Install View Module
 To implement this task do the following:
