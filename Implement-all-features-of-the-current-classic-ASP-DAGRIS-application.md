@@ -81,42 +81,46 @@ You will notice we only created the content types without their fields. We will 
 To create a bulk of the fields, follow the instruction below:
 
 1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
-2. Issue the following commands to create the relevant feilds:
-  * **Breed**
+2. Issue the following commands to create the relevant fields:
+
+**Breed**
 ```
   drush field-create breed field_synonyms,text,text_field field_subgroup,text,text_field field_special_characteristics,text_long,textarea
 ```
-  * **Breed Country**
+
+**Breed Country**
 ```  
   drush field-create breed_country field_local_name,text,textfield field_present_use,text,textfield field_main_location,text,textfield field_risk_cause,text,textfield field_habitat,text,textfield field_environment_report,text_long,textarea field_rainfall,text,textfield field_temprature,text,textfield field_relative_humidity,text,textfield field_altitude,text,textfield field_vegetation,text,textfield field_latitude,text,textfield field_logitude,text,textfield field_bc_comment,text_long,textarea
 ```
 
-  * **Breed Image**
+**Breed Image**
 ```
   drush field-create breed_image field_copyright,text,textfield field_institution,text,textfield
 ```
 
-  * **Breed Population**
+**Breed Population**
 ```
   drush field-create breed_population field_census_year,number_integer,textfield field_report_year,number_integer,textfield  field_number_of_females,number_integer,textfield  field_number_of_males,number_integer,textfield  field_number_in_ai,number_integer,textfield  field_trend_of_females,text_long,textarea  field_population_comment,text_long,textarea
 ```
 
-  * **Breed Weblink**
+**Breed Weblink**
 ```
   drush field-create breed_weblink field_bw_description,text_long,textarea
 ```
 
-  * **Contact**
+**Contact**
 ```
   drush field-create contact field_full_name,text,textfield field_email,text,textfield field_pobox,text,textfield field_city,text,textfield field_telephone,text,textfield field_fax,text,textfield field_descriptor,text,textfield
 ```
 
-  * **Trait**
+**Trait**
 ```
   drush field-create trait field_trait_value,text,textfield field_age,number_integer,textfield field_mean,number_float,textfield field_standard_deviation,number_float,textfield field_standard_error,number_float,textfield field_size,text,textfield field_tr_comment,text_long,textarea field_management,text_long,textarea
 ```
 
-  * **Trait Type**
+**Trait Type**
 ```
   drush field-create trait_type field_data_type,text,textfield field_identifier_required,list_boolean,options_onoff field_age_required,list_boolean,options_onoff field_use_in_summary,list_boolean,options_onoff 
 ```
+
+**Note:** Not all content types need extra fields, e.g. for `Bibliography` we are not going to add any additional fields, the default ones that are added during the creation of the content type will suffice. 
