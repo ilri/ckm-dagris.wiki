@@ -59,4 +59,29 @@ From the above diagram the following entities are identified as being a Drupal C
 
 The rest are to be considered as Drupal Taxonomy Terms. To create our the above content types we will be using Drupal's admin interface.
 
-1.  
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
+2. Open up your browser and go to, http://dagris.local/
+3. Log in as administrator, `user: admin` and `password: pass`.
+4. Using the admin toolbar go to, `Structure > Content Types > Add Content Type`.
+5. For each item listed below add a new content type alone with the adjacent description:
+  * Bibliography : Information to be attached as reference to breed data collected by DAGRIS. This information is found in another system, CGSpace.
+  * Breed : The main focus of the DAGRIS system. Describes an animal of a particular species, found in a specific country; exhibiting defined traits.
+  * Breed Country : The country in which a breed is found.
+  * Breed Image : Image data of breeds to be collected from third party image hosting, Flickr.
+  * Breed Population : The population of a breed in a certain country.
+  * Breed Weblink : External sources of information about a particular breed.
+  * Contact : The person who observed a trait and reported it.
+  * Trait : A trait of a given breed.
+  * Trait Type : The type under which a certain trait is grouped under.
+
+You will notice we only created the content types without their fields. We will be creating most of the fields for each content type using Drush commands. However, we need to revisit every content type to finalize its list of fields and its inter-relationship with other content types.
+
+## Creating Content Type Fields
+
+To create a bulk of the fields, follow the instruction below:
+
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
+2. Issue the following commands to create the relevant feilds:
+  * **Breed**
+
+  `drush field-create breed field_synonyms,text,text_field field_subgroup,text,text_field field_special_characteristics,text_long,textarea`
