@@ -28,4 +28,4 @@ As usual, GitHub allows you to create a pull request which you should do without
 
 The data to be collected in DAGRIS is visualized in the following diagram below:
 
-![DB Diagram](https://github.com/ilri/DAGRIS/raw/master/_wiki/dagris_diagram_refined.png)
+[![DB Diagram](https://github.com/ilri/DAGRIS/raw/master/_wiki/dagris_diagram_refined.png)](https://github.com/ilri/DAGRIS/raw/master/_wiki/dagris_diagram_refined.png)
