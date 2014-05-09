@@ -86,3 +86,37 @@ To create a bulk of the fields, follow the instruction below:
 ```
   drush field-create breed field_synonyms,text,text_field field_subgroup,text,text_field field_special_characteristics,text_long,textarea
 ```
+  * **Breed Country**
+```  
+  drush field-create breed_country field_local_name,text,textfield field_present_use,text,textfield field_main_location,text,textfield field_risk_cause,text,textfield field_habitat,text,textfield field_environment_report,text_long,textarea field_rainfall,text,textfield field_temprature,text,textfield field_relative_humidity,text,textfield field_altitude,text,textfield field_vegetation,text,textfield field_latitude,text,textfield field_logitude,text,textfield field_bc_comment,text_long,textarea
+```
+
+  * **Breed Image**
+```
+  drush field-create breed_image field_copyright,text,textfield field_institution,text,textfield
+```
+
+  * **Breed Population**
+```
+  drush field-create breed_population field_census_year,number_integer,textfield field_report_year,number_integer,textfield  field_number_of_females,number_integer,textfield  field_number_of_males,number_integer,textfield  field_number_in_ai,number_integer,textfield  field_trend_of_females,text_long,textarea  field_population_comment,text_long,textarea
+```
+
+  * **Breed Weblink**
+```
+  drush field-create breed_weblink field_bw_description,text_long,textarea
+```
+
+  * **Contact**
+```
+  drush field-create contact field_full_name,text,textfield field_email,text,textfield field_pobox,text,textfield field_city,text,textfield field_telephone,text,textfield field_fax,text,textfield field_descriptor,text,textfield
+```
+
+  * **Trait**
+```
+  drush field-create trait field_trait_value,text,textfield field_age,number_integer,textfield field_mean,number_float,textfield field_standard_deviation,number_float,textfield field_standard_error,number_float,textfield field_size,text,textfield field_tr_comment,text_long,textarea field_management,text_long,textarea
+```
+
+  * **Trait Type**
+```
+  drush field-create trait_type field_data_type,text,textfield field_identifier_required,list_boolean,options_onoff field_age_required,list_boolean,options_onoff field_use_in_summary,list_boolean,options_onoff 
+```
