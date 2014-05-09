@@ -6,19 +6,9 @@ Task #7 - Install and Configure Domain Access Module handles the installation an
 
  * task-7 - The specific branch where that task would be implemented, it is branched from `master`.
 
-## Basic Steps
-
-These are the basic steps we'll take every time we want to start up our VM, log in and moving to  its Web document root:
-
-1. Open your terminal: `Ctrl+Alt+T`
-2. Go to Project root directory: `cd Projects/drupal/DAGRIS`
-3. Start up the VM: `vagrant up`
-4. Once the VM is started, log in to the VM: `vagrant ssh`
-5. Move to the web document root folder: `cd /var/www/html`, this will be where we'll issue the `drush` command to install the domain access module.
-
 ## Download Domain Access Module:
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
 2. Download the domain access module, `drush dl domain`
 
 This will download the Domain Access module suite. Before you can enable the modules, however, there is some ground work we need to do.
@@ -41,7 +31,7 @@ You need to make sure that you machine would be able to route the country domain
 
 **Instruct VM to handle the sub-domains**
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
 3. Open the `/etc/hosts` file of the host, `sudo vim /etc/hosts`.
 4. Add the following line right under the previously added entry, `127.0.0.1 dagris.local` the following three (you can add others later):
 
@@ -60,7 +50,7 @@ You need to make sure that you machine would be able to route the country domain
 
 As reference you can read the `INSTALL.txt` file in the root directory of the Domain Access module.
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
 2. Enable the Domain Access suite using Drush: `drush en domain* --uri="http://dagris.local/"`
 3. This might give out errors but no worries! To enable Domain Access we need to reference Domain Access' own `settings.inc`. In order to do that open up the project files on you machine with your favorite editor, mine is [SublimeText 3](http://www.sublimetext.com/3) and the open the file `sites/default/settings.php` and include the following line at the end of the file:
 
@@ -79,7 +69,7 @@ So now we've installed Domain Access, it time to configure it.
 
 Before we can go into that, we will diverge and install one useful module and disable one core module. The module to be installed is the [Admin Menu](https://drupal.org/project/admin_menu) that is very useful for navigating our Drupal backend when logged in as an Admin. So install Admin Menu:
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
 2. Download the module using Drush, `drush dl admin_menu`.
 3. Enable the module, `drush en admin_menu`.
 4. Disable the core `Toolbar` module (has the same function as Admin Menu but the latter is better), `drush dis toolbar`.
@@ -100,7 +90,7 @@ Now coming back to our main task here, lets configure Domain Access to handle ou
 
 This creates the domain for the Ethipian DAGRIS site, please do the same for the Kenyan and Vietnamese ones. Alternatively you can use Drush to add the domains as follows:
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
 2. Run the following commands: 
    * `drush domain-add ken.dagris.local 'DAGRIS Kenya'`
    * `drush domain-add vnm.dagris.local 'DAGRIS Vietnam'`
@@ -129,14 +119,14 @@ This concludes the installation and preliminary configuration of Domain Access, 
 
 After finishing up work that affects you database, i.e. a module installation, be sure to always export your database to the `_db` folder using Drush:
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
 2. Run the Drush command to export your database, `drush sql-dump > _db/dagris_db.sql`
 
 This will export your current database to an sql file in the `_db` folder.
 
 **Note:** This entails that one should also import the database to Drupal after pulling in new commit as follows:
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Sprint-1#basic-steps).
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
 2. Pull the new commit: `git pull origin branch-name`.
 3. Drop your current database, `drush sql-drop`.
 4. Then import the new one, `drush sql-cli < _db/dagris_db.sql`
