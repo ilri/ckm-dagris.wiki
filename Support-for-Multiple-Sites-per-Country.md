@@ -84,7 +84,7 @@ Now coming back to our main task here, lets configure Domain Access to handle ou
   *  **Name:** DAGRIS Ethiopia
   *  Keep everything else the same
 
-    ![Domain Setting](https://github.com/ilri/DAGRIS/raw/master/_wiki/dagris_domain_info.png)
+    ![Domain Setting](img/dagris_domain_info.png)
 
 5. Save the domain record using the button at the bottom of the form.
 
@@ -99,19 +99,19 @@ Once you are done adding those domains, you can see that all four sites are now 
 
 * http://dagris.local
 
-  ![DAGRIS Global](https://github.com/ilri/DAGRIS/raw/master/_wiki/dagris_global.png)
+  ![DAGRIS Global](img/dagris_global.png)
 
 * http://eth.dagris.local
 
-  ![DAGRIS Ethiopia](https://github.com/ilri/DAGRIS/raw/master/_wiki/dagris_eth.png)
+  ![DAGRIS Ethiopia](img/dagris_eth.png)
 
 * http://ken.dagris.local
 
-  ![DAGRIS Kenya](https://github.com/ilri/DAGRIS/raw/master/_wiki/dagris_ken.png)
+  ![DAGRIS Kenya](img/dagris_ken.png)
 
 * http://vnm.dagris.local
 
-  ![DAGRIS Vietnam](https://github.com/ilri/DAGRIS/raw/master/_wiki/dagris_vnm.png)
+  ![DAGRIS Vietnam](img/dagris_vnm.png)
 
 This concludes the installation and preliminary configuration of Domain Access, that enables the Multi-Site feature request.
 
