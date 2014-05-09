@@ -83,5 +83,6 @@ To create a bulk of the fields, follow the instruction below:
 1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
 2. Issue the following commands to create the relevant feilds:
   * **Breed**
-
-  `drush field-create breed field_synonyms,text,text_field field_subgroup,text,text_field field_special_characteristics,text_long,textarea`
+```
+  drush field-create breed field_synonyms,text,text_field field_subgroup,text,text_field field_special_characteristics,text_long,textarea
+```
