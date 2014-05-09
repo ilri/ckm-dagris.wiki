@@ -23,3 +23,9 @@ Once we've exported our database then we're ready to commit our changes and push
 5. Since you're on a new branch, you will only need to push your entire branch to the remote repo, `git push -u origin task-10`
 
 As usual, GitHub allows you to create a pull request which you should do without any delays.
+
+# Define content creation forms
+
+The data to be collected in DAGRIS is visualized in the following diagram below:
+
+![DB Diagram](https://github.com/ilri/DAGRIS/raw/master/_wiki/dagris_diagram_refined.png)
