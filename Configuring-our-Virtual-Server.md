@@ -21,8 +21,9 @@ Second we will configure the web server on our Virtual Machine to handle custom 
    * to make sure that Composer has been properly installed, run the command, `composer -v`
 2. Make sure Composer's global bin directory is on the system PATH (recommended):
 
-   `sed -i '1i export PATH="$HOME/.composer/vendor/bin:$PATH"' $HOME/.bashrc
-source $HOME/.bashrc`
+
+   `sed -i '1i export PATH="$HOME/.composer/vendor/bin:$PATH"' $HOME/.bashrc`
+   `source $HOME/.bashrc`
 
 3. To install the stabel 6.* version of Drush using Composer:
    * run the command, `composer global require drush/drush:6.*`
