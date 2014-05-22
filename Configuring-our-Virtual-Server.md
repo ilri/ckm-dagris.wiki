@@ -23,6 +23,7 @@ Second we will configure the web server on our Virtual Machine to handle custom 
 
 
    `sed -i '1i export PATH="$HOME/.composer/vendor/bin:$PATH"' $HOME/.bashrc`
+
    `source $HOME/.bashrc`
 
 3. To install the stabel 6.* version of Drush using Composer:
