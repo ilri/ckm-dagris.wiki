@@ -8,7 +8,7 @@ Please consider the contents of this is page as a very concise introduction to t
 * [Git Workflows book by Yan Pritzker](http://documentup.com/skwp/git-workflows-book)
 * [Git Cheatsheet from GitHub](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 
-# Git Basics 
+# Git Basics
 
 ## Adding Project to Git
 A local git is created when project files are added to git by issuing this command in the terminal: (assuming you are in the project root directory)
@@ -17,7 +17,7 @@ A local git is created when project files are added to git by issuing this comma
 
 The repository would be placed in a `.git` ( a '.' before a directory name in Linux means it's a hidden folder) directory. At this stage you have an empty repository. To add all your project files run the following command:
 
-`git add .` 
+`git add .`
 
 The '.' here signifies all files to be added to the repository. You can also add files individually as follows:
 
@@ -38,7 +38,7 @@ This adds the GitHub DAGRIS repository as our `origin` named remote repository. 
 
 Now that we have all our project files added to the repository and referenced a remote repository; it's time to commit our changes to git. Committing to git is similar to checking in work you done in a day and signing it in.
 
-So to a commit your changes run in the terminal 
+So to a commit your changes run in the terminal
 
 `git commit -a -m "Initial Commit"`
 
@@ -62,7 +62,7 @@ A Git branch is a copy of the original set of files in the repository (or a copy
 
 Although you can do several other things with branches, the two thing mentioned above are more or less the two things we will concern ourselves with.
 
-Branches can exist both on local and remote repository. However, you can have more local branches that you have on your remotes or vice versa. There is no hard and fast rule that states you need to have the same branches on both sides, but it usually always is the case. 
+Branches can exist both on local and remote repository. However, you can have more local branches that you have on your remotes or vice versa. There is no hard and fast rule that states you need to have the same branches on both sides, but it usually always is the case.
 
 You can also pull from or push to a specific remote repository. However, you can only commit to a remote branch from a local branch of the same exact name, i.e. while you are on the **sprint01** branch you can pull from `origin sprint01` as follows:
 
@@ -86,26 +86,26 @@ Using this tool one could visually make changes to conflicting files and then sa
 
 ## Pull --rebase
 
-**Always push before you pull!**. This make sure changes that were made by someone else that currently is not found in your local repository to be included first. However, a regular pull from a remote would sometimes need to do an automatic merge commit. These kind of commits can actually be avoided by using a `pull --rebase`, since they do not convey any useful information to others. 
+**Always push before you pull!**. This make sure changes that were made by someone else that currently is not found in your local repository to be included first. However, a regular pull from a remote would sometimes need to do an automatic merge commit. These kind of commits can actually be avoided by using a `pull --rebase`, since they do not convey any useful information to others.
 
 Git allows us to override the default behavior of a `git pull` command by `git pull --rebase` as follows:
 
-`git config --global --bool pull.rebase true` 
+`git config --global --bool pull.rebase true`
 
 # Workflow - GitHub Flow
 
 You are highly encouraged to go through the ["Understanding the GitHub Flow"](https://guides.github.com/introduction/flow/index.html) page. We will be adopting that workflow to our project since it's very well supported in GitHub.
 
-GitHub Flow is primarily based on the concept of branching to implement features and when features are completed the feature implementer opens up a [pull request](https://help.github.com/articles/using-pull-requests), that members of the team can review and merge to the primary branch. This very clean cycle helps teams keep track of changes being made to the primary branch while allowing developers to create branches that they can work with and experiment with the changes that they have made without affecting other people's work. 
+GitHub Flow is primarily based on the concept of branching to implement features and when features are completed the feature implementer opens up a [pull request](https://help.github.com/articles/using-pull-requests), that members of the team can review and merge to the primary branch. This very clean cycle helps teams keep track of changes being made to the primary branch while allowing developers to create branches that they can work with and experiment with the changes that they have made without affecting other people's work.
 
 A typical workflow with the a more concrete example would go as follows:
 
 1. The [DAGRIS](https://github.com/ilri/DAGRIS) project central repository is already created on GitHub.
 2. Clone that, `git clone git@github.com:ilri/DAGRIS.git` to your local machine.
-3. Create a feature branch more specifically a [task](https://github.com/ilri/DAGRIS/wiki/Workflow#task) branch, `git checkout -b task-231-feature-to-implement`. You can also just name your branch as `task-231` for the sake of brevity. 
-4. Once a meaningful amount of work is done, usually at the end of each day, the developer commits his/her changes to the task branch, 
-  
-  `git commit -am "Message of what has been done. #231". 
+3. Create a feature branch more specifically a [task](Workflow#task) branch, `git checkout -b task-231-feature-to-implement`. You can also just name your branch as `task-231` for the sake of brevity.
+4. Once a meaningful amount of work is done, usually at the end of each day, the developer commits his/her changes to the task branch,
+
+  `git commit -am "Message of what has been done. #231".
 
 5. After one or more several commits if the feature described under the task is done, then the developer makes the last commit of the task, with appropriate message to auto close/fix the task.
 
@@ -128,7 +128,7 @@ This  section describes an adaptation of Scrum to GitHub. The main idea behind t
 A list Project Backlog Items would comprise the Project Backlog. This list contains the main features to be implemented on a granular level. This list is more or less already defined in the **Objectives** section of DAGRIS Drupal Porting Project Terms of Reference.
 
 ## Sprints
-Sprints will be represented as [milestones](https://github.com/ilri/DAGRIS/issues/milestones) in GitHub. Each Task will be defined under a milestone, i.e. a task is otherwise know as a Sprint Backlog Item. 
+Sprints will be represented as [milestones](https://github.com/ilri/DAGRIS/issues/milestones) in GitHub. Each Task will be defined under a milestone, i.e. a task is otherwise know as a Sprint Backlog Item.
 
 ## Tasks
 A task is the smallest element of work, usually to be completed within a day. A task is the same thing as a Sprint Backlog Item as each task is defined within a Sprint. One or more tasks would define to a single Sprint. Tasks are referenced in each git commit message so as to related work done at any given time to a task assigned to the developer.
