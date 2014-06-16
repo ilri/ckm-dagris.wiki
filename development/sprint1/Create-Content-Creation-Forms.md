@@ -28,7 +28,7 @@ As usual, GitHub allows you to create a pull request which you should do without
 
 The data to be collected in DAGRIS is visualized in the following diagram below: (Click on image to get a larger view).
 
-[![DB Diagram](../../images/dagris_diagram_refined.png)](../../images/dagris_diagram_refined.png)
+[![DB Diagram](images/dagris_diagram_refined.png)](images/dagris_diagram_refined.png)
 
 This data model was taken from the original DAGRIS application and hence updates to this structure are to be expected. As one can tell from the design there is an interrelationship between the different entities and this in Drupal can be achieved through the use of [Entity Reference Module](https://drupal.org/project/entityreference). We will be installing this module (with its dependencies). Another module we will put to use is the [Date Module](https://drupal.org/project/date) to add a Date Widget as addition to the default Drupal widgets.
 
