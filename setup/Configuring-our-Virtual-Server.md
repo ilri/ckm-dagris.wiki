@@ -15,7 +15,7 @@ Second we will configure the web server on our Virtual Machine to handle custom 
 
 ## Install Drush
 
-1. First install [Composer](https://getcomposer.org/), a dependency manager for PHP, while still logged into the virtual server: 
+1. First install [Composer](https://getcomposer.org/), a dependency manager for PHP, while still logged into the virtual server:
    * run the command, `curl -sS https://getcomposer.org/installer | php`
    * then, `sudo mv composer.phar /usr/local/bin/composer`
    * to make sure that Composer has been properly installed, run the command, `composer -v`
@@ -32,7 +32,7 @@ Second we will configure the web server on our Virtual Machine to handle custom 
 
 ## Configure Web Server(Apache)
 
-In order for the web server to handle requests with custom local domains, e.g. http://dagris.local/, we need to configure it. 
+In order for the web server to handle requests with custom local domains, e.g. http://dagris.local/, we need to configure it.
 
 1. First we need to edit our default apache2 configuration located `/etc/apache2/sites-available/000-default.conf` as follows:
   * While still connected to the virtual server, run the command `sudo vim /etc/apache2/sites-available/000-default.conf`
@@ -62,6 +62,6 @@ This is required so as to route the requests that we make on our machine to our 
   `192.168.33.10   dagris.local`
 4. Save `Ctrl+S`, and close file.
 
-To check if everything works, open a web browser on your machine and point it to `http://dagris.local`. This should bring up the Drupal initial install page but please don't install it just yet. See [Installing Drupal on Virtual Machine](https://github.com/ilri/DAGRIS/wiki/Install-Drupal-on-Virtual-Machine) next. 
+To check if everything works, open a web browser on your machine and point it to `http://dagris.local`. This should bring up the Drupal initial install page but please don't install it just yet. See [Installing Drupal on Virtual Machine](Install-Drupal-on-Virtual-Machine) next.
 
- 
+

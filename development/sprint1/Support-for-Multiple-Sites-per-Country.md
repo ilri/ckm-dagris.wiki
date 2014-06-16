@@ -8,14 +8,14 @@ Task #7 - Install and Configure Domain Access Module handles the installation an
 
 ## Download Domain Access Module:
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
+1. Go through the [Basic Steps](Common-Tasks#basic-steps).
 2. Download the domain access module, `drush dl domain`
 
 This will download the Domain Access module suite. Before you can enable the modules, however, there is some ground work we need to do.
 
 ## Host and VM Server Configuration
 
-You need to make sure that you machine would be able to route the country domains to your VM. You do this in [similar fashion](https://github.com/ilri/DAGRIS/wiki/Configuring-our-Virtual-Server#edit-etchosts-on-host-machine) to how we routed `dagris.local` to our VM.
+You need to make sure that you machine would be able to route the country domains to your VM. You do this in [similar fashion](Configuring-our-Virtual-Server#edit-etchosts-on-host-machine) to how we routed `dagris.local` to our VM.
 
 **Point 3 sub-domains to the VM from Host**
 
@@ -31,7 +31,7 @@ You need to make sure that you machine would be able to route the country domain
 
 **Instruct VM to handle the sub-domains**
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
+1. Go through the [Basic Steps](Common-Tasks#basic-steps).
 3. Open the `/etc/hosts` file of the host, `sudo vim /etc/hosts`.
 4. Add the following line right under the previously added entry, `127.0.0.1 dagris.local` the following three (you can add others later):
 
@@ -50,7 +50,7 @@ You need to make sure that you machine would be able to route the country domain
 
 As reference you can read the `INSTALL.txt` file in the root directory of the Domain Access module.
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/development/common_tasks#basic-steps).
+1. Go through the [Basic Steps](Common-Tasks#basic-steps).
 2. Enable the Domain Access suite using Drush: `drush en domain* --uri="http://dagris.local/"`
 3. This might give out errors but no worries! To enable Domain Access we need to reference Domain Access' own `settings.inc`. In order to do that open up the project files on you machine with your favorite editor, mine is [SublimeText 3](http://www.sublimetext.com/3) and the open the file `sites/default/settings.php` and include the following line at the end of the file:
 
@@ -69,7 +69,7 @@ So now we've installed Domain Access, it time to configure it.
 
 Before we can go into that, we will diverge and install one useful module and disable one core module. The module to be installed is the [Admin Menu](https://drupal.org/project/admin_menu) that is very useful for navigating our Drupal backend when logged in as an Admin. So install Admin Menu:
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/development/common_tasks#basic-steps).
+1. Go through the [Basic Steps](Common-Tasks#basic-steps).
 2. Download the module using Drush, `drush dl admin_menu`.
 3. Enable the module, `drush en admin_menu`.
 4. Disable the core `Toolbar` module (has the same function as Admin Menu but the latter is better), `drush dis toolbar`.
@@ -84,13 +84,13 @@ Now coming back to our main task here, lets configure Domain Access to handle ou
   *  **Name:** DAGRIS Ethiopia
   *  Keep everything else the same
 
-    ![Domain Setting](img/dagris_domain_info.png)
+    ![Domain Setting](images/dagris_domain_info.png)
 
 5. Save the domain record using the button at the bottom of the form.
 
 This creates the domain for the Ethipian DAGRIS site, please do the same for the Kenyan and Vietnamese ones. Alternatively you can use Drush to add the domains as follows:
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/development/common_tasks#basic-steps).
+1. Go through the [Basic Steps](Common-Tasks#basic-steps).
 2. Run the following commands:
    * `drush domain-add ken.dagris.local 'DAGRIS Kenya'`
    * `drush domain-add vnm.dagris.local 'DAGRIS Vietnam'`
@@ -99,23 +99,23 @@ Once you are done adding those domains, you can see that all four sites are now 
 
 * http://dagris.local
 
-  ![DAGRIS Global](../../images/dagris_global.png)
+  ![DAGRIS Global](images/dagris_global.png)
 
 * http://eth.dagris.local
 
-  ![DAGRIS Ethiopia](../../images/dagris_eth.png)
+  ![DAGRIS Ethiopia](images/dagris_eth.png)
 
 * http://ken.dagris.local
 
-  ![DAGRIS Kenya](../../images/dagris_ken.png)
+  ![DAGRIS Kenya](images/dagris_ken.png)
 
 * http://vnm.dagris.local
 
-  ![DAGRIS Vietnam](../../images/dagris_vnm.png)
+  ![DAGRIS Vietnam](images/dagris_vnm.png)
 
 This concludes the installation and preliminary configuration of Domain Access, that enables the Multi-Site feature request.
 
-Make sure you [Export your database](https://github.com/ilri/DAGRIS/wiki/development/common-tasks#export-drupal-database) so that changes made to the database are also tracked by git.
+Make sure you [Export your database](Common-Tasks#export-drupal-database) so that changes made to the database are also tracked by git.
 
 ## Commit changes made to Git
 
