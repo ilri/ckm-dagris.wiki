@@ -417,15 +417,15 @@ For both Content Types and Taxonomy Vocabularies, we need to tweek the fields fo
 
 We need to edit the labels for each of the newly created fields of content types. To do that do the following: (e.g. breed content type)
 
-1. Using the admin tool bar go to, Structure > Content Types  > Breed > Manage fields, there you will find every field listed.
+1. Using the admin tool bar go to, `Structure > Content Types  > Breed > Manage fields`, there you will find every field listed.
 
-[![Breed Fields](images/breed_manage_fields.png)](images/breed_manage_fields.png)
+  [![Breed Fields](images/breed_manage_fields.png)](images/breed_manage_fields.png)
 
 2. Use edit link to access the edit form for each field. Change the label as appropriate and save the form.
 
 Similarly for any taxonomy vocabulary follow these steps: (e.g. breed group)
 
-1. Using the admin tool bar go to, Structure > Taxonomy  > Breed Group > Manage fields, there you will find every field listed.
+1. Using the admin tool bar go to, `Structure > Taxonomy  > Breed Group > Manage fields`, there you will find every field listed.
 2. Use edit link to access the edit form for each field. Change the label as appropriate and save the form.
 
 
