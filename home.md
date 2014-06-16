@@ -4,7 +4,7 @@ We will be using this wiki for documenting everything we do during the developme
 
 
 1. [Introduction](introduction)
-2. [Development Environment Setup](setup/index)
+2. [Development Environment Setup](setup/setup)
   * [Operating System(Desktop): Ubuntu 14.04 LTS](setup/desktop_operating_system)
   * [Version Control: Git](setup/version_control)
   * [Client/Server communication: OpenSSH](setup/client_server_communication)
@@ -21,6 +21,6 @@ We will be using this wiki for documenting everything we do during the developme
   * [Installing Drupal on Virtual Machine](setup/install_drupal_on_virtual_machine)
   * [Development Tools](setup/development_tools)
   * [Productivity Suite: LibreOffice](setup/productivity_suite)
-3. [Workflow](workflow/index)
+3. [Workflow](workflow/workflow)
 4. [Development](development/index)
-  * [Sprint 1](development/sprint1/index)
+  * [Sprint 1](development/sprint1/sprint1)
