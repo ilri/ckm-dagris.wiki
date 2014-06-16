@@ -7,7 +7,7 @@ This feature includes the following tasks.
 # Install View Module
 To implement this task do the following:
 
-1. Go through the [Basic Steps](common_tasks#basic-steps).
+1. Go through the [Basic Steps](Common-Tasks#basic-steps).
 2. On your machine, create a new branch, `git checkout -b task-10`
 3. Use Drush to download the views module, `drush dl views`
 4. Once that completes, use Drush again to install the module with its dependency, [Chaos Tools](https://drupal.org/project/ctools), `drush en views views-ui`
@@ -61,7 +61,7 @@ From the above diagram the following entities are identified as being a Drupal C
 
 The rest are to be considered as Drupal Taxonomy Terms. To create our the above content types we will be using Drupal's admin interface.
 
-1. Go through the [Basic Steps](common_tasks#basic-steps).
+1. Go through the [Basic Steps](Common-Tasks#basic-steps).
 2. Open up your browser and go to, http://dagris.local/
 3. Log in as administrator, `user: admin` and `password: pass`.
 4. Using the admin toolbar go to, `Structure > Content Types > Add Content Type`.
@@ -112,7 +112,7 @@ You will notice we only created the content types without their custom fields. W
 
 To create a bulk of the fields, follow the instruction below:
 
-1. Go through the [Basic Steps](common_tasks#basic-steps).
+1. Go through the [Basic Steps](Common-Tasks#basic-steps).
 2. Issue the following commands to create the relevant fields:
 
 **Bibliography**
@@ -298,4 +298,156 @@ drush field-create bibliography field_control,text,text_field
                                 field_use_in_summary,list_boolean,options_onoff
 ```
 
-**Note:** Not all content types need extra fields, e.g. for `Bibliography` we are not going to add any additional fields, the default ones that are added during the creation of the content type will suffice.
+**Note:** The command need to in one line with only a space between field definitions. Not all content types need extra fields, e.g. for `Bibliography` we are not going to add any additional fields, the default ones that are added during the creation of the content type will suffice.
+
+# Define taxonomy term forms
+
+Similarly we define the forms we need to fill in the taxonomy terms. The list of taxonomy terms is as follows:
+
+* Breed Group
+* Breed Species (or simply Species)
+* Country
+* Document Type
+* Management Condition
+* Region
+* Risk Status
+* Sex
+* Sex Group
+* Trait Category
+* Trait Value Type
+
+1. Go through the [Basic Steps](Common-Tasks#basic-steps).
+2. Open up your browser and go to, http://dagris.local/
+3. Log in as administrator, `user: admin` and `password: pass`.
+4. Using the admin toolbar go to, `Structure > Taxonomy > Add Vocabulary`.
+5. For each item listed below add a new vocabulary alone with the adjacent description:
+    * **Breed Group**
+      * Description: A group to which a breed belongs to.
+    * **Breed Species**
+      * Description: The species of a breed.
+    * **Country**
+      * Description: The country in which a breed is found or whose traits have been observed in.
+    * **Document Type**
+      * Description: The type of document studied.
+    * **Management Condition**
+      * Descriptioin: The management condition of a breed's trait.
+    * **Region**
+      * Description: The geographical region to which a country belongs to.
+    * **Risk Status**
+      * Description: The risk status of a breed in the country in which it is found in.
+    * **Sex**
+      * Description: Sex of a breed that exhibits a trait type.
+    * **Sex Group**
+      * Description: The sex groups related to a trait type.
+    * **Trait Category**
+      * Description: The category of a breed's trait.
+    * **Trait Value Type**
+      * Description: The value type of trait, quantitative, descriptive or both.
+
+## Creating Taxonomy Terms Fields
+
+To create the custom fields for a few of the vocabularies that require extra field, follow the instruction below
+
+1. Go through the [Basic Steps](Common-Tasks#basic-steps).
+2. Issue the following commands to create the relevant fields:
+
+**Breed Group**
+```
+  drush field-create breed_group field_ref_bg_species,entityreference,autocomplete
+                                 field_bg_origin,text,textfield
+                                 --entity_type=taxonomy_term
+```
+**Breed Species**
+```
+  drush field-create breed_species field_scientific_name,text,textfield
+                                   --entity_type=taxonomy_term
+```
+**Country**
+```
+  drush field-create country field_ref_ct_region,entityreference,autocomplete
+                             field_ct_code,text,textfield
+                             field_ct_iso3_code,text,textfield
+                             field_ct_iso_number,text,textfield
+                             --entity_type=taxonomy_term
+```
+**Document Type**
+
+Not needed
+
+**Management Condition**
+
+Not needed
+
+**Region**
+```
+  drush field-create region field_ref_rg_parent,entityreference,autocomplete
+                            --entity_type=taxonomy_term
+```
+
+**Risk Status**
+
+Not needed
+
+**Sex**
+```
+  drush field-create sex field_ref_sx_parent,entityreference,autocomplete
+                         field_ref_sx_sex_group,entityreference,autocomplete
+                         field_ref_sx_species,entityreference,autocomplete
+                         field_sex_code,text,textfield
+                         --entity_type=taxonomy_term
+```
+
+**Sex Group**
+
+Not Needed
+
+**Trait Category**
+
+Not Needed
+
+**Trait Value Type**
+
+Not Needed
+
+# Form Fields Enhancement
+
+For both Content Types and Taxonomy Vocabularies, we need to tweek the fields for each form. There are two things we need to do; edit field labels and set referred entities.
+
+## Field Labels
+
+We need to edit the labels for each of the newly created fields of content types. To do that do the following: (e.g. breed content type)
+
+1. Using the admin tool bar go to, Structure > Content Types  > Breed > Manage fields, there you will find every field listed.
+
+[![Breed Fields](images/breed_manage_fields.png)](images/breed_manage_fields.png)
+
+2. Use edit link to access the edit form for each field. Change the label as appropriate and save the form.
+
+Similarly for any taxonomy vocabulary follow these steps: (e.g. breed group)
+
+1. Using the admin tool bar go to, Structure > Taxonomy  > Breed Group > Manage fields, there you will find every field listed.
+2. Use edit link to access the edit form for each field. Change the label as appropriate and save the form.
+
+
+## Entity References
+
+Although we were able to create the field referencing different entities from one another, we haven't actually specified to which entit one reference.
+
+For any entity, be it a content type or a taxnonomy term, the steps to do this are the same:
+
+1. Go to the fields management page of the entity.
+2. Select a field with field type "Entity Reference".
+3. In the "Entity Selection" section of the field settings form, select the Target Type, a target type could be of several types but we are only interested in two types:
+  * Node: references a Drupal Content Type
+  * Taxonomy Term: refernces a Drupal Taxonomy Term
+4. Depending of the entity you want to reference pick one of the two choices from above.
+5. From the Target bundles list, choose the exact name of the entity to reference.
+6. From the sort by list, use any field you want to sort the list of entity references, normal to use either name or title in ascending order.
+7. Save form to attach entity type.
+
+After doing the above for each entity reference field we've created; we are ready to move on to our next task, [Data Migration](Data-Migration).
+
+
+
+
+
