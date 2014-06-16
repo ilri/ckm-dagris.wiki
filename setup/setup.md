@@ -24,7 +24,7 @@ The setup and use of each tool listed above is thoroughly discussed in the follo
   * [Cloning the DAGRIS project ](https://github.com/ilri/DAGRIS/wiki/setup/cloning_the_dagris_project)
   * [Configuring our Virtual Server](https://github.com/ilri/DAGRIS/wiki/setup/configuring_our_virtual_server)
     * [Install gd: Graphics Library for PHP](https://github.com/ilri/DAGRIS/wiki/setup/configuring_our_virtual_server#install-php5-gd-library)
-    * [Install Drush: Our Drupal Scripting Tool](https://github.com/ilri/DAGRIS/wiki/setup/configuring_our_virtual)server#install-drush)
+    * [Install Drush: Our Drupal Scripting Tool](https://github.com/ilri/DAGRIS/wiki/setup/configuring_our_virtual_server#install-drush)
     * [Configure Web Server(Apache)](https://github.com/ilri/DAGRIS/wiki/setup/configuring_our_virtual_server#configure-web-serverapache)
     * [Editing `/etc/hosts` on Host Machine](https://github.com/ilri/DAGRIS/wiki/setup/configuring_our_virtual_server#edit-etchosts-on-host-machine)
   * [Installing Drupal on Virtual Machine](https://github.com/ilri/DAGRIS/wiki/setup/install_drupal_on_virtual_machine)
