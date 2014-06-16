@@ -1,4 +1,4 @@
-Before we can go ahead and clone the DAGRIS project, we need to do a one time Github setup on our host machine which should have [git](https://github.com/ilri/DAGRIS/wiki/Version-Control:-Git) and [SSH](https://github.com/ilri/DAGRIS/wiki/Client-Server-Communication:-OpenSSH) installed by now.
+Before we can go ahead and clone the DAGRIS project, we need to do a one time Github setup on our host machine which should have [git](https://github.com/ilri/DAGRIS/wiki/Version-Control:-Git) and [SSH](https://github.com/ilri/DAGRIS/wiki/setup/client_server_communication) installed by now.
 
 The authoritative page for setting up Github access on you machine is found on the [official github setup documentation page](https://help.github.com/articles/set-up-git). For our purposes, however, we need to setup our global username and email as well as [generate SSH keys and add them to Github](https://help.github.com/articles/generating-ssh-keys).Without further-ado here are the steps to do exactly just that.
 
@@ -6,9 +6,9 @@ The authoritative page for setting up Github access on you machine is found on t
 
 1. Open your terminal, `Ctrl+Alt+t`.
 2. Set the global git `username` by running the command, `git config --global user.name your_github_username`
-3. Set the global git `email` by running the command, `git config --global user.email your_github_email` 
+3. Set the global git `email` by running the command, `git config --global user.email your_github_email`
 
-  **Note:** The _your_github_username_ and _your_github_email_ are placeholders for your actual github.com username and email, respectively. 
+  **Note:** The _your_github_username_ and _your_github_email_ are placeholders for your actual github.com username and email, respectively.
 
 **Generating SSH Keys**
 

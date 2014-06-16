@@ -1,4 +1,4 @@
-This feature can be implemented using the [Domain Access](http://www.drupal.org/project/domain) module. 
+This feature can be implemented using the [Domain Access](http://www.drupal.org/project/domain) module.
 
 > The **Domain Access** project is a suite of modules that provide tools for running a group of affiliated sites from one Drupal installation and a single shared database. The module allows you to share users, content, and configurations across a group of sites.
 
@@ -39,18 +39,18 @@ You need to make sure that you machine would be able to route the country domain
   * `127.0.0.1 ken.dagris.local` for Kenya
   * `127.0.0.1 vnm.dagris.local` for Vietnam
 
-5. Save and close file, `Esc` then `:wq`. 
+5. Save and close file, `Esc` then `:wq`.
 6. Next do edit the Apache config file to handle any subdomain. Open the `sites-available` configuration
-  `sudo vim /etc/apache2/sites-available/000-default.conf` 
+  `sudo vim /etc/apache2/sites-available/000-default.conf`
 7. Add the following line just after the `ServerName dagris.local` entry, `ServerAlias *.dagris.local`.
-8. Save and close file, `Esc` then `:wq`. 
+8. Save and close file, `Esc` then `:wq`.
 9. Restart Apache Web Server for it to pick up the changes, `sudo service apache2 restart`.
 
 ## Install Domain Access
 
 As reference you can read the `INSTALL.txt` file in the root directory of the Domain Access module.
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/development/common_tasks#basic-steps).
 2. Enable the Domain Access suite using Drush: `drush en domain* --uri="http://dagris.local/"`
 3. This might give out errors but no worries! To enable Domain Access we need to reference Domain Access' own `settings.inc`. In order to do that open up the project files on you machine with your favorite editor, mine is [SublimeText 3](http://www.sublimetext.com/3) and the open the file `sites/default/settings.php` and include the following line at the end of the file:
 
@@ -69,12 +69,12 @@ So now we've installed Domain Access, it time to configure it.
 
 Before we can go into that, we will diverge and install one useful module and disable one core module. The module to be installed is the [Admin Menu](https://drupal.org/project/admin_menu) that is very useful for navigating our Drupal backend when logged in as an Admin. So install Admin Menu:
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/development/common_tasks#basic-steps).
 2. Download the module using Drush, `drush dl admin_menu`.
 3. Enable the module, `drush en admin_menu`.
 4. Disable the core `Toolbar` module (has the same function as Admin Menu but the latter is better), `drush dis toolbar`.
 
-Now coming back to our main task here, lets configure Domain Access to handle our 3 new domains: `eth.dagris.local`, `ken.dagris.local` and `vnm.dagris.local`. 
+Now coming back to our main task here, lets configure Domain Access to handle our 3 new domains: `eth.dagris.local`, `ken.dagris.local` and `vnm.dagris.local`.
 
 1. Using you browser, go to `http://dagris.local/`.
 2. Log in, using the admin credentials, User: admin, Pass: pass.
@@ -90,8 +90,8 @@ Now coming back to our main task here, lets configure Domain Access to handle ou
 
 This creates the domain for the Ethipian DAGRIS site, please do the same for the Kenyan and Vietnamese ones. Alternatively you can use Drush to add the domains as follows:
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
-2. Run the following commands: 
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/development/common_tasks#basic-steps).
+2. Run the following commands:
    * `drush domain-add ken.dagris.local 'DAGRIS Kenya'`
    * `drush domain-add vnm.dagris.local 'DAGRIS Vietnam'`
 
@@ -99,37 +99,23 @@ Once you are done adding those domains, you can see that all four sites are now 
 
 * http://dagris.local
 
-  ![DAGRIS Global](img/dagris_global.png)
+  ![DAGRIS Global](../../images/dagris_global.png)
 
 * http://eth.dagris.local
 
-  ![DAGRIS Ethiopia](img/dagris_eth.png)
+  ![DAGRIS Ethiopia](../../images/dagris_eth.png)
 
 * http://ken.dagris.local
 
-  ![DAGRIS Kenya](img/dagris_ken.png)
+  ![DAGRIS Kenya](../../images/dagris_ken.png)
 
 * http://vnm.dagris.local
 
-  ![DAGRIS Vietnam](img/dagris_vnm.png)
+  ![DAGRIS Vietnam](../../images/dagris_vnm.png)
 
 This concludes the installation and preliminary configuration of Domain Access, that enables the Multi-Site feature request.
 
-## Export your Database
-
-After finishing up work that affects you database, i.e. a module installation, be sure to always export your database to the `_db` folder using Drush:
-
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
-2. Run the Drush command to export your database, `drush sql-dump > _db/dagris_db.sql`
-
-This will export your current database to an sql file in the `_db` folder.
-
-**Note:** This entails that one should also import the database to Drupal after pulling in new commit as follows:
-
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
-2. Pull the new commit: `git pull origin branch-name`.
-3. Drop your current database, `drush sql-drop`.
-4. Then import the new one, `drush sql-cli < _db/dagris_db.sql`
+Make sure you [Export your database](https://github.com/ilri/DAGRIS/wiki/development/common-tasks#export-drupal-database) so that changes made to the database are also tracked by git.
 
 ## Commit changes made to Git
 
@@ -140,7 +126,7 @@ The last thing to do is commit our changes to git and push them to our GitHub re
 1. Open the terminal, `Ctrl+Alt+T`.
 2. Move to you project folder, `cd Projects/durpal/DAGRIS`.
 3. See what has been done, `git status`
-4. You will see that there are two folder that have been added but not tracked by git: 
+4. You will see that there are two folder that have been added but not tracked by git:
 
    ```shell
 # On branch task-7
@@ -151,7 +137,7 @@ The last thing to do is commit our changes to git and push them to our GitHub re
 #	sites/all/modules/domain/
    ```
 5. So we need to add those to git: `git add .`, the dot tells git to add everything that has not been added.
-6. Then we'll do our commit: `git commit -am "Install and Configure Domain Access Closes #7"` 
+6. Then we'll do our commit: `git commit -am "Install and Configure Domain Access Closes #7"`
 
 **Note:** The `Closes #7` means that we're automatically closing the task we've been working on that, is [Install and Configure Domain Access Module #7](https://github.com/ilri/DAGRIS/issues/7).
 
@@ -164,7 +150,7 @@ The last thing to do is commit our changes to git and push them to our GitHub re
   make sure you are on the `task-7` branch
 
    `git checkout task-7`
-  
+
    `git push -u origin task-7`
 
 This should seal the deal!

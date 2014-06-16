@@ -1,4 +1,4 @@
-This feature includes the following tasks. 
+This feature includes the following tasks.
 
 * [Install Views Module #10](https://github.com/ilri/DAGRIS/issues/10)
 * [Define content creation forms #8](https://github.com/ilri/DAGRIS/issues/8)
@@ -7,14 +7,14 @@ This feature includes the following tasks.
 # Install View Module
 To implement this task do the following:
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/development/common_tasks#basic-steps).
 2. On your machine, create a new branch, `git checkout -b task-10`
 3. Use Drush to download the views module, `drush dl views`
 4. Once that completes, use Drush again to install the module with its dependency, [Chaos Tools](https://drupal.org/project/ctools), `drush en views views-ui`
 
-This will install the Views module in our Drupal project and will also alter our database. This means once we've done the installation we need to [export our database using Drush](https://github.com/ilri/DAGRIS/wiki/Support-for-Multiple-Sites-per-Country#export-your-database) to include it in our commit. 
+This will install the Views module in our Drupal project and will also alter our database. This means once we've done the installation we need to [export our database using Drush](https://github.com/ilri/DAGRIS/wiki/development/sprint1/support_for_multiple_sites_per_country#export-your-database) to include it in our commit.
 
-Once we've exported our database then we're ready to commit our changes and push to remote.
+Once we've exported the database then we're ready to commit our changes and push to remote.
 
 1. Open the terminal, `Ctrl+Alt+T`.
 2. Go to the project root folder on your machine, `cd Projects/drupal/DAGRIS`
@@ -28,9 +28,9 @@ As usual, GitHub allows you to create a pull request which you should do without
 
 The data to be collected in DAGRIS is visualized in the following diagram below: (Click on image to get a larger view).
 
-[![DB Diagram](img/dagris_diagram_refined.png)](img/dagris_diagram_refined.png)
+[![DB Diagram](../../images/dagris_diagram_refined.png)](../../images/dagris_diagram_refined.png)
 
-This data model was taken from the original DAGRIS application and hence updates to this structure are to be expected. As one can tell from the design there is an interrelationship between the different entities and this in Drupal can be achieved through the use of [Entity Reference Module](https://drupal.org/project/entityreference). We will be installing this module (with its dependencies). Another module we will put to use is the [Date Module](https://drupal.org/project/date) to add a Date Widget as addition to the default Drupal widgets. 
+This data model was taken from the original DAGRIS application and hence updates to this structure are to be expected. As one can tell from the design there is an interrelationship between the different entities and this in Drupal can be achieved through the use of [Entity Reference Module](https://drupal.org/project/entityreference). We will be installing this module (with its dependencies). Another module we will put to use is the [Date Module](https://drupal.org/project/date) to add a Date Widget as addition to the default Drupal widgets.
 
 ## Install Entity Reference and Date Modules
 To install these modules:
@@ -59,7 +59,7 @@ From the above diagram the following entities are identified as being a Drupal C
 
 The rest are to be considered as Drupal Taxonomy Terms. To create our the above content types we will be using Drupal's admin interface.
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/development/common_tasks#basic-steps).
 2. Open up your browser and go to, http://dagris.local/
 3. Log in as administrator, `user: admin` and `password: pass`.
 4. Using the admin toolbar go to, `Structure > Content Types > Add Content Type`.
@@ -80,7 +80,7 @@ You will notice we only created the content types without their fields. We will 
 
 To create a bulk of the fields, follow the instruction below:
 
-1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/Common-Tasks#basic-steps).
+1. Go through the [Basic Steps](https://github.com/ilri/DAGRIS/wiki/development/common_tasks#basic-steps).
 2. Issue the following commands to create the relevant fields:
 
 **Breed**
@@ -89,7 +89,7 @@ To create a bulk of the fields, follow the instruction below:
 ```
 
 **Breed Country**
-```  
+```
   drush field-create breed_country field_local_name,text,textfield field_present_use,text,textfield field_main_location,text,textfield field_risk_cause,text,textfield field_habitat,text,textfield field_environment_report,text_long,textarea field_rainfall,text,textfield field_temprature,text,textfield field_relative_humidity,text,textfield field_altitude,text,textfield field_vegetation,text,textfield field_latitude,text,textfield field_logitude,text,textfield field_bc_comment,text_long,textarea
 ```
 
@@ -120,7 +120,7 @@ To create a bulk of the fields, follow the instruction below:
 
 **Trait Type**
 ```
-  drush field-create trait_type field_data_type,text,textfield field_identifier_required,list_boolean,options_onoff field_age_required,list_boolean,options_onoff field_use_in_summary,list_boolean,options_onoff 
+  drush field-create trait_type field_data_type,text,textfield field_identifier_required,list_boolean,options_onoff field_age_required,list_boolean,options_onoff field_use_in_summary,list_boolean,options_onoff
 ```
 
-**Note:** Not all content types need extra fields, e.g. for `Bibliography` we are not going to add any additional fields, the default ones that are added during the creation of the content type will suffice. 
+**Note:** Not all content types need extra fields, e.g. for `Bibliography` we are not going to add any additional fields, the default ones that are added during the creation of the content type will suffice.
