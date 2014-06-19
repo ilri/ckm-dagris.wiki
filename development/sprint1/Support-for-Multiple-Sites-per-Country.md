@@ -32,19 +32,19 @@ You need to make sure that you machine would be able to route the country domain
 **Instruct VM to handle the sub-domains**
 
 1. Go through the [Basic Steps](Common-Tasks#basic-steps).
-3. Open the `/etc/hosts` file of the host, `sudo vim /etc/hosts`.
-4. Add the following line right under the previously added entry, `127.0.0.1 dagris.local` the following three (you can add others later):
+2. Open the `/etc/hosts` file of the host, `sudo vim /etc/hosts`.
+3. Add the following line right under the previously added entry, `127.0.0.1 dagris.local` the following three (you can add others later):
 
   * `127.0.0.1 eth.dagris.local` for Ethiopia
   * `127.0.0.1 ken.dagris.local` for Kenya
   * `127.0.0.1 vnm.dagris.local` for Vietnam
 
-5. Save and close file, `Esc` then `:wq`.
-6. Next do edit the Apache config file to handle any subdomain. Open the `sites-available` configuration
+4. Save and close file, `Esc` then `:wq`.
+5. Next do edit the Apache config file to handle any subdomain. Open the `sites-available` configuration
   `sudo vim /etc/apache2/sites-available/000-default.conf`
-7. Add the following line just after the `ServerName dagris.local` entry, `ServerAlias *.dagris.local`.
-8. Save and close file, `Esc` then `:wq`.
-9. Restart Apache Web Server for it to pick up the changes, `sudo service apache2 restart`.
+6. Add the following line just after the `ServerName dagris.local` entry, `ServerAlias *.dagris.local`.
+7. Save and close file, `Esc` then `:wq`.
+8. Restart Apache Web Server for it to pick up the changes, `sudo service apache2 restart`.
 
 ## Install Domain Access
 
