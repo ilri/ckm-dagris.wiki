@@ -101,7 +101,7 @@ Now we are ready to flesh out the custom module.
   * *migrate_dagris.module* - another default Drupal module file, we will not have anything in there but it needs to be created.
   * *migrate_dagris.migrate.inc* - a `migrate` module required file that implements the `hook_migrate_api` function that is used to register the migration class that we are going to create.
 
-    ```
+    ```php
     /**
      * Implements hook_migrate_api().
      * Specifies we are using v2 of the migrate api
