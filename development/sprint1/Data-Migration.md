@@ -8,7 +8,7 @@ The above points make it extremely difficult if not impossible to just migrate d
 * [Create a custom module that builds on the Migrate module to do actual migration from the new MySQL database to Drupal's database which also a MySQL Database](Data-Migration.md#creating-migrate-dagris-module)
 * [Run the migration scripts created in our custom module to migrate the data](Data-Migration.md#run-the-migration)
 
-# Convert the MSSQL DB to MySQL DB
+## Convert the MSSQL DB to MySQL DB
 
 Unfortunately, this requires a running MSSQL Server which can only run on a Windows Operating System. Therefore, temporarily we need to boot into a Windows Machine one that has both MSSQL and MySQL installed. The steps I have taken to do this are as follow:
 
@@ -35,7 +35,7 @@ Unfortunately, this requires a running MSSQL Server which can only run on a Wind
 
 Now that we've successfuly migrated our data to MySQL it now time to create a custom module that would allow us to move the data into Drupal.
 
-# Creating Migrate DAGRIS module
+## Creating Migrate DAGRIS module
 
 To start off we need to install the migrate module first.
 
@@ -56,7 +56,7 @@ Now we are ready to flesh out the custom module.
 1. In the codebase, under `sites/all/modules`, create a directory called `migrate_dagris`
 2. Go into the directory and create the following files:
   * *migrate_dagris.info* - default Drupal module information file. The contents of which are shown below (copy and paste):
-    ```php
+    ```
     name = "Migrate DAGRIS"
     description = "Module to migrate DAGRIS data"
     package = "DAGRIS"
@@ -100,7 +100,8 @@ Now we are ready to flesh out the custom module.
     ```
   * *migrate_dagris.module* - another default Drupal module file, we will not have anything in there but it needs to be created.
   * *migrate_dagris.migrate.inc* - a `migrate` module required file that implements the `hook_migrate_api` function that is used to register the migration class that we are going to create.
-    ```php
+
+    ```
     /**
      * Implements hook_migrate_api().
      * Specifies we are using v2 of the migrate api
@@ -1851,12 +1852,12 @@ Now we are ready to flesh out the custom module.
 
 After creating the directory structre and the files with their contents, it's important to let Drupal pick up these changes by clear the Drupal Cache. To do this run in the terminal from within the project directory the following drush command, `drush cc all`.
 
-##View the Migration Status
+## View the Migration Status
 
 Once we have our migration files in place we can see the migration status. The status indicates if:
   * we have run migration previously
   * every migration finished without error or not
-  * shows the errors encoutered if any and some other usefult things.
+  * shows the errors encountered if any and some other useful things.
 
 We can view the status of our migration either through `drush` or the `migration ui` in Drupal.
 
@@ -1876,7 +1877,7 @@ To view the migration status in Drupal:
 
 Using the Drupal interface you can get more detail about each migration class by clicking on the name of the migration. This is very helpful in making sure the relevant fields are mapped from the source to the Drupal entity.
 
-# Run the Migration
+## Run the Migration
 
 Now the only thing left to do is run the migration, to actually move the data to our Drupal database.
 
@@ -1887,7 +1888,7 @@ Now the only thing left to do is run the migration, to actually move the data to
 
 Once the migration finishes, make sure everything has been migrated by verifying that there are not error messages in the `migate ui`.
 
-# Commit your work
+## Commit your work
 
 As usual, once we complete a task (several tasks in this case) we need to make sure we export our database and commit our changes to git.
 
