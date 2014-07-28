@@ -10,7 +10,7 @@ These are the basic steps we'll take every time we want to start up our VM, log 
 
 # Export Drupal Database
 
-fter finishing up work that affects you database, i.e. a module installation, be sure to always export your database to the `_db` folder using Drush:
+After finishing up work that affects you database, i.e. a module installation, be sure to always export your database to the `_db` folder using Drush:
 
 1. Go through the [Basic Steps](Common-Tasks#basic-steps) above.
 2. Run the Drush command to export your database, `drush sql-dump > _db/dagris_db.sql`
@@ -25,3 +25,11 @@ This will export your current database to an sql file in the `_db` folder.
 2. Pull the new commit: `git pull origin branch-name`.
 3. Drop your current database, `drush sql-drop`.
 4. Then import the new one, `drush sql-cli < _db/dagris_db.sql`
+
+# Install Contributed Modules
+
+1. Go through the [Basic Steps](Common-Tasks#basic-steps) above.
+2. Issue the following command, `drush dl module_name`
+3. Enable downloaded module, `drush en module_name`
+
+**Note:** Make sure you replace `module_name` with the name of the project/module.
