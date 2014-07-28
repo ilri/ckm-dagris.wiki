@@ -35,15 +35,15 @@ By combining these two modules we will be able to have our four independent form
 
 1. [Install](Common-Tasks#install-contributed-modules) the Empty Page and Advanced Form Block modules.
 2. Create Empty Pages to hold the Form Blocks for each independent content type, using the admin toolbar go to `Structure > Empty Page Callbacks > Add Callback`.
-    ![Empty Page Callbacks](images/empty_page_callbacks.png)
+    [![Empty Page Callbacks](images/empty_page_callbacks.png)](images/empty_page_callbacks.png)
 3. Create the form blocks, using the admin toolbar go to `Advanced Form Block Settings`
-    ![Advanced Form Blocks](images/breed_afb.png)
+    [![Advanced Form Blocks](images/breed_afb.png)](images/breed_afb.png)
     Do this for all content types.
 4. Configure the newly created blocks to show only on the empty pages, go to `Structure > Blocks`. In the **disabled** blocks list find blocks similar to `Breed (Add Form Block) Type: breed` and move them to `Content` region.
 5. Configure each block to only show the fields you want to show and the pages on which the form would be available. Click on the `Configure` link next to the block name.
-    ![Advanced Form Blocks Settings 1](images/breed_afb_settings_1.png)
+    [![Advanced Form Blocks Settings 1](images/breed_afb_settings_1.png)](images/breed_afb_settings_1.png)
 6. Set the page on which the block should be shown.
-    ![Advanced Form Blocks Settings 2](images/breed_afb_settings_2.png)
+    [![Advanced Form Blocks Settings 2](images/breed_afb_settings_2.png)](images/breed_afb_settings_2.png)
 
 Now that we have configured the independent forms to appear at their designate URL. Test how everything works by going to the following URLs:
 
@@ -57,9 +57,9 @@ Next we will add menu entries linking to these pages:
 **Main Menu**
 1. Go to, `Structure > Menu > Main Menu > Add Link`
 2. First add the top level menu item:
-  ![Contribute Main Menu](images/contribute_main_menu.png)
+  [![Contribute Main Menu](images/contribute_main_menu.png)](images/contribute_main_menu.png)
 3. Then add the children links for all independent content type form pages:
-  ![Contribute Main Menu Add Breed Link](images/contribute_main_menu_add_breed.png)
+  [![Contribute Main Menu Add Breed Link](images/contribute_main_menu_add_breed.png)](images/contribute_main_menu_add_breed.png)
 
 **Block Menu**
 We want to have a block listing the links to the above created independent content type form pages. To do this we would need to write some `HTML` and style it with Bootstrap classes.
@@ -76,9 +76,10 @@ We want to have a block listing the links to the above created independent conte
   </div>
   ```
 
-  ![Contribute Block](images/contribute_block.png)
+  [![Contribute Block](images/contribute_block.png)](images/contribute_block.png)
 
 ##Related Data Form
+
 
 
 ##Related Data Links with counts
