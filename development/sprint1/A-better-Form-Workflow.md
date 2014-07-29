@@ -80,9 +80,127 @@ We want to have a block listing the links to the above created independent conte
 
 ##Related Data Form
 
+Once independent content types are created, it is expected that other related content types are to be created. This is done through the use of Modal forms. From the independent content types, only `Breed` and `Breed Country` have related content types.
 
+**Breed**
+  * Breed Country
+  * Breed Images
+  * Breed Web Links
+  * Trait
+
+**Breed Country**
+  * Breed Population
+
+When using these modal form we should not be selecting the parent content type in the forms. To be able to auto-select and hide the parent entry, we need to [install](Common-Tasks#install-contributed-modules) a module, [Entity Reference Current](https://www.drupal.org/project/entityreference_current).
+
+Once that is done we need to configure the related content type forms to automatically find the value of the parent entity and hide the form element. To do that:
+
+1. Go to, `Structures > Content Types > Breed Country > Breed`
+2. In the **Additional Behaviors** section, select the `Entity Reference Current` option and set the **Action** select to `Hide Field`
+3. Repeat steps 1 & 2 for Breed Image, Breed Weblink and Trait (parent for these three is also Breed) and Breed Population whose parent is Breed Country.
+
+Now we will use the `Twitter Bootstrap Modal` module to convert our Advanced Form Blocks for the related entities into Bootstrap modal pop-ups, with one minor modification.
+
+1. Go to `Modules > Twitter Bootstrap Modal > Configure`
+2. Select the `Twitter Bootstrap Modal Block` tab
+3. In the **Valid jQuery Classes/IDs to trigger TB Block Modal (One per line)** textarea fill in the following selector: `.region-sidebar-second .block-afb`
+4. Select the default `Simple Link` option for the **Type of Twitter Bootstrap Button** select
+
+Although highly frowned up on, we need to make one single modification to the `Twitter Bootstrap Modal` module. A single like of JavaScript that is.
+
+1. In your DAGRIS project file system, go to `sites/all/modules/twitter_bootstrap_modal/twitter_bootstrap_modal_block/twitter_bootstrap_modal_block.js`
+2. Comment out the entire line #29, and add the following `$(this).children('.node-form').wrapAll('<div class="modal-body" />');`
+
+Adding the following line properly encapsulates our forms within modals.
+
+[![Breed Web link Modal](images/breed_weblink_modal.png)](images/breed_weblink_modal.png)
 
 ##Related Data Links with counts
+
+In this section we will look at how we can provide quick menu links to related data created for a breed / breed country along with the exact number of related data that has been associated with the parent content type.
+
+In order to do this we need to create a view and also use another module to do the counting of related entries for us.
+
+1. [Install](Common-Tasks#install-contributed-modules) the [Entity Reference Count](https://www.drupal.org/project/entityreference_count) module.
+2. Add hidden count fields for Breed, go to `Structure > Content Types > Breed > Manage Fields` add the following fields:
+  [![Breed Count Fields](images/breed_count_fields.png)](images/breed_count_fields.png)
+3. Make sure that you select the field that references Breed from the related content types as follows:
+  [![Breed Count Fields Setting](images/breed_count_fields_setting.png)](images/breed_count_fields_setting.png)
+4. Do the same for Breed Countries (parent content type) and Population (child/related content type).
+
+**Note** We need to update all Breed and Breed Country records so the counts reflect the correct number of related entries. To do mass operation on Drupal is not that straight forward and requires contributed modules. We need to [install](Common-Tasks#install-contributed-modules) the [Administration Views](https://www.drupal.org/project/admin_views) module along with dependency; [Views Bulk Operations](https://www.drupal.org/project/views_bulk_operations).
+
+After installing these modules do the following:
+
+1. Go to, `Content`, filter the content by choosing `Breed` from the **Type** selection.
+2. Select the operation to be done all Breed entries, i.e., `Publish`.
+3. Tick checkbox before the `Title` header to select all entries on the page.
+4. Immediately a button will appear as the first entry of the list, labeled `Select all 922 rows in this view`.
+5. Execute the operation by clicking on the `Execute` button.
+
+  [![Mass Update Breeds](images/mass_update_breeds.png)](images/mass_update_breeds.png)
+
+Do the same for Breed Countries as well.
+
+Finally we will create the block view to house links to the related data:
+
+1. Go to, 'Structure > Views > Add new View'.
+2. In the new View form add the following
+  * View Name: Breed Children Links
+  * Show: Content
+  * of Type: Breed
+3. Remove the **Create a Page** selection, we want a block not a page.
+4. Select the **Create a Block** option and keep the default options.
+5. Click on the `Continue & edit` button.
+6. On the edit view page,
+  [![Breed Children Links](images/breed_children_links.png)](images/breed_children_links.png)
+7. Click on the last Field, i.e., `Content: Breed Weblinks Count`
+8. Choose to **Rewrite Results** by selecting `Rewrite the output of this field` checkbox and in the text area fill in the following HTML which will place a bootstrap styled list group containing links to each related entity of a given breed. It also includes the number of related entities that are registered under the parent entity.
+
+  ```html
+  <h3>Related Data</h3>
+  <ul class="list-group">
+    <li class="list-group-item">
+      <a href="/breed/[nid]/countries">
+        Breed Countries
+        <span class="badge pull-right">[field_br_breed_countries_coun]</span>
+      </a>
+    </li>
+    <li class="list-group-item">
+      <a href="/breed/[nid]/images">
+        Breed Images
+        <span class="badge  pull-right">[field_br_breed_images_count]</span>
+      </a>
+    </li>
+    <li class="list-group-item">
+      <a href="/breed/[nid]/weblinks">
+        Breed Web Links
+        <span class="badge  pull-right">[field_br_breed_weblinks_count]</span>
+      </a>
+    </li>
+    <li class="list-group-item">
+      <a href="/breed/[nid]/traits">
+        Trait
+        <span class="badge  pull-right">[field_br_breed_traits_count]</span>
+      </a>
+    </li>
+  </ul>
+  ```
+
+9. Click on the `Apply (all displays)` button to save.
+10. Also make sure that your changes are permanently saved by clicking on the `Save` button at the top of the view edit page.
+
+You can test you view by providing a contextual filter, the id of the Breed you want check, e.g., 3229. This will output a very simplified block but on the actual page the styling would be proper.
+
+One last thing to do for this section is to configure the block to show on the site only on `Breed` type pages and to place it in a proper region. To do that:
+
+1. Go to, `Structure > Blocks`.
+2. Find the `Related Data - Breed` block and place in the **Primary** region. Click on the save button at the bottom of the page.
+3. Click on the `Configure` link adjacent to the block.
+4. Go to the **Content Types** section and select `Breed`.
+5. Save the block.
+
+This places the block on the left-hand side of the each Breed page. Do the above steps to add the `Breed Country Related Data` block.
 
 
 ##Listings
