@@ -1,13 +1,13 @@
 The main purpose of the DAGRIS system is to collect data and to analyze it. The data collection is done through forms; how we move about from one form to the other needs to feel as natural as possible. For this reason, our aim in the following sections is to start improving the user experience when using the system to collect data. Although, the whole process of improving the user experience would span the entire length of the project; we will start by making the form more intuitive.
 
-#What do we want to achieve?
+##What we want to achieve
 On a very high level we want to have the following:
 
-  * [Modern Theme that provides many of the page components that we want](A-better-Form-Workflow#bootstrap-theme)
-  * [Build a data collection workflow centered around breeds](A-better-Form-Workflow#breed-based-workflow)
-  * [Allow users to add data without opening multiple pages at a time](A-better-Form-Workflow#breed-related-data-form-modals)
-  * [Provide means to easily navigate from one data set to another related data set](A-better-Form-Workflow#related-data-links)
-  * [Provide listings of registered data that is search-able](A-better-Form-Workflow#listings)
+  * [Modern Theme that provides many of the page components that we want](A-better-Workflow#bootstrap-theme)
+  * [Build a data collection workflow centered around breeds](A-better-Workflow#breed-based-workflow)
+  * [Allow users to add data without opening multiple pages at a time](A-better-Workflow#breed-related-data-form-modals)
+  * [Provide means to easily navigate from one data set to another related data set](A-better-Workflow#related-data-links)
+  * [Provide listings of registered data that is search-able](A-better-Workflow#listings)
 
 ##Bootstrap Theme
 
@@ -202,5 +202,6 @@ One last thing to do for this section is to configure the block to show on the s
 
 This places the block on the left-hand side of the each Breed page. Do the above steps to add the `Breed Country Related Data` block.
 
+[![Related Data Links and Modal Forms](images/related_data_links_and_modal_forms.png)](images/related_data_links_and_modal_forms.png)
 
 ##Listings
