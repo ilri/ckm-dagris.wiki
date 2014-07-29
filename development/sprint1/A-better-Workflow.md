@@ -5,8 +5,8 @@ On a very high level we want to have the following:
 
   * [Modern Theme that provides many of the page components that we want](A-better-Workflow#bootstrap-theme)
   * [Build a data collection workflow centered around breeds](A-better-Workflow#breed-based-workflow)
-  * [Allow users to add data without opening multiple pages at a time](A-better-Workflow#breed-related-data-form-modals)
-  * [Provide means to easily navigate from one data set to another related data set](A-better-Workflow#related-data-links)
+  * [Allow users to add data without opening multiple pages at a time](A-better-Workflow#related-data-form)
+  * [Provide means to easily navigate from one data set to another related data set](A-better-Workflow#related-data-links-with-counts)
   * [Provide listings of registered data that is search-able](A-better-Workflow#listings)
 
 ##Bootstrap Theme
