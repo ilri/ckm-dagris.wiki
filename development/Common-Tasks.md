@@ -1,12 +1,22 @@
-# Basic Steps
+# Project Root Folder
 
 These are the basic steps we'll take every time we want to start up our VM, log in and moving to  its Web document root:
 
 1. Open your terminal: `Ctrl+Alt+T`
-2. Go to Project root directory: `cd Projects/drupal/DAGRIS`
+2. Go to Project root directory: `cd Projects/drupal/eap`
 3. Start up the VM: `vagrant up`
 4. Once the VM is started, log in to the VM: `vagrant ssh`
-5. Move to the web document root folder: `cd /var/www/html`, this will be where we'll issue the `drush` commands.
+5. Move to the web document root folder: `cd /var/www/html/eap`, this will be where we'll issue the `drush` commands.
+
+# D7 Project Root Folder
+
+These are the basic steps we'll take every time we want to start up our VM, log in and moving to the new D7 site document root:
+
+1. Open your terminal: `Ctrl+Alt+T`
+2. Go to Project root directory: `cd Projects/drupal/eap_d7`
+3. Start up the VM: `vagrant up`
+4. Once the VM is started, log in to the VM: `vagrant ssh`
+5. Move to the web document root folder: `cd /var/www/html/eap_d7`, this will be where we'll issue the `drush` commands.
 
 # Export Drupal Database
 

@@ -139,7 +139,7 @@ The last thing to do is commit our changes to git and push them to our GitHub re
 5. So we need to add those to git: `git add .`, the dot tells git to add everything that has not been added.
 6. Then we'll do our commit: `git commit -am "Install and Configure Domain Access Closes #7"`
 
-**Note:** The `Closes #7` means that we're automatically closing the task we've been working on that, is [Install and Configure Domain Access Module #7](https://github.com/ilri/DAGRIS/issues/7).
+**Note:** The `Closes #7` means that we're automatically closing the task we've been working on that, is [Install and Configure Domain Access Module #7](https://github.com/ilri/ckm-dagris/issues/7).
 
 ## Push our Local Branch
 

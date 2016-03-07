@@ -28,7 +28,7 @@ Now all files have been added to git but they haven't been committed yet, we wil
 
 ## Adding Remote GitHub Repository
 
-A **Remote** is a repository that is not located on the development machine. Usually this is located online on GitHub, e.g. [DAGRIS](https://github.com/ilri/DAGRIS). To add this reference to our local git repository run the following command:
+A **Remote** is a repository that is not located on the development machine. Usually this is located online on GitHub, e.g. [DAGRIS](https://github.com/ilri/ckm-dagris). To add this reference to our local git repository run the following command:
 
 `git remote add origin git@github.com:ilri/DAGRIS.git`
 
@@ -50,7 +50,7 @@ We reference an issue with in commit messages as follows:
 
 `git commit -am "Install and Configure Drupal to support Multisites #23"`
 
-This commit, as indicated by the text, installs and configures Drupal which is a task identified by issue number `#23`. So every commit we make to the repository should **always** be associated with a task which intern is related to a **Sprint Backlog Item**. A **Sprint Backlog Item** is a selected **Product Backlog Item** for a particular sprint. This would be further explained below in the [Issues](https://github.com/ilri/DAGRIS/wiki/Workflow#issues) section.
+This commit, as indicated by the text, installs and configures Drupal which is a task identified by issue number `#23`. So every commit we make to the repository should **always** be associated with a task which intern is related to a **Sprint Backlog Item**. A **Sprint Backlog Item** is a selected **Product Backlog Item** for a particular sprint. This would be further explained below in the [Issues](https://github.com/ilri/ckm-dagris/wiki/Workflow#issues) section.
 
 ## Branching and Merging
 
@@ -100,7 +100,7 @@ GitHub Flow is primarily based on the concept of branching to implement features
 
 A typical workflow with the a more concrete example would go as follows:
 
-1. The [DAGRIS](https://github.com/ilri/DAGRIS) project central repository is already created on GitHub.
+1. The [DAGRIS](https://github.com/ilri/ckm-dagris) project central repository is already created on GitHub.
 2. Clone that, `git clone git@github.com:ilri/DAGRIS.git` to your local machine.
 3. Create a feature branch more specifically a [task](Workflow#task) branch, `git checkout -b task-231-feature-to-implement`. You can also just name your branch as `task-231` for the sake of brevity.
 4. Once a meaningful amount of work is done, usually at the end of each day, the developer commits his/her changes to the task branch,
@@ -117,7 +117,7 @@ A typical workflow with the a more concrete example would go as follows:
 
   When you do this GitHub would automatically detect that a new branch has been added to the repository and would provide you with the option of sending a pull request.
 
-7. Go to the main [DAGRIS](https://github.com/ilri/DAGRIS) repository page.
+7. Go to the main [DAGRIS](https://github.com/ilri/ckm-dagris) repository page.
 8. Select the branch you want to create a pull request to.
 9. Use the green button with the pull request icon to start your pull request and the follow instructions that come along.
 
@@ -128,7 +128,7 @@ This  section describes an adaptation of Scrum to GitHub. The main idea behind t
 A list Project Backlog Items would comprise the Project Backlog. This list contains the main features to be implemented on a granular level. This list is more or less already defined in the **Objectives** section of DAGRIS Drupal Porting Project Terms of Reference.
 
 ## Sprints
-Sprints will be represented as [milestones](https://github.com/ilri/DAGRIS/issues/milestones) in GitHub. Each Task will be defined under a milestone, i.e. a task is otherwise know as a Sprint Backlog Item.
+Sprints will be represented as [milestones](https://github.com/ilri/ckm-dagris/issues/milestones) in GitHub. Each Task will be defined under a milestone, i.e. a task is otherwise know as a Sprint Backlog Item.
 
 ## Tasks
 A task is the smallest element of work, usually to be completed within a day. A task is the same thing as a Sprint Backlog Item as each task is defined within a Sprint. One or more tasks would define to a single Sprint. Tasks are referenced in each git commit message so as to related work done at any given time to a task assigned to the developer.
